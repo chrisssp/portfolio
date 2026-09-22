@@ -208,6 +208,7 @@ export interface Dictionary {
       language: string;
       themeLight: string;
       themeDark: string;
+      themeSystem: string;
       githubStars: string;
       githubRepos: string;
       blog: string;

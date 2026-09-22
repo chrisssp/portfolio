@@ -8,6 +8,7 @@ import { type CSSProperties, useEffect, useRef, useState } from "react";
 import { FaGithub, FaLinkedin, FaYoutube } from "react-icons/fa";
 import {
    MdArrowBack,
+   MdBrightnessAuto,
    MdClose,
    MdDarkMode,
    MdDescription,
@@ -37,7 +38,7 @@ export const Header = ({
    showBack = false,
    backHref,
 }: HeaderProps) => {
-   const { setTheme, resolvedTheme } = useTheme();
+   const { setTheme, theme, resolvedTheme } = useTheme();
    const { isOpen: mobileMenuOpen, setOpen: setMobileMenuOpen } =
       useMobileMenu();
    const [mounted, setMounted] = useState(false);
@@ -121,6 +122,12 @@ export const Header = ({
       const newLang = lang === "en" ? "es" : "en";
       const newPath = pathname.replace(`/${lang}`, `/${newLang}`);
       router.replace(newPath);
+   };
+
+   const cycleTheme = () => {
+      if (theme === "system") setTheme("light");
+      else if (theme === "light") setTheme("dark");
+      else setTheme("system");
    };
 
    const handleBackClick = () => {
@@ -264,15 +271,19 @@ export const Header = ({
                      <div className="w-px h-4 sm:h-6 bg-subtle mx-1" />
                      <button
                         type="button"
-                        onClick={() =>
-                           setTheme(resolvedTheme === "dark" ? "light" : "dark")
-                        }
+                        onClick={cycleTheme}
                         className="flex items-center justify-center px-3 sm:px-4 py-1 sm:py-2 text-body hover:text-primary hover:bg-surface transition-all duration-300 rounded-lg sm:rounded-xl leading-none cursor-pointer hover:scale-[1.02] active:scale-95"
                         aria-label={
-                           resolvedTheme === "dark" ? "Light mode" : "Dark mode"
+                           theme === "system"
+                              ? dict.nav.themeSystem
+                              : resolvedTheme === "dark"
+                                ? dict.nav.themeLight
+                                : dict.nav.themeDark
                         }
                      >
-                        {resolvedTheme === "dark" ? (
+                        {theme === "system" ? (
+                           <MdBrightnessAuto className="size-4 sm:size-5 shrink-0" />
+                        ) : resolvedTheme === "dark" ? (
                            <MdLightMode className="size-4 sm:size-5 shrink-0" />
                         ) : (
                            <MdDarkMode className="size-4 sm:size-5 shrink-0" />
@@ -366,22 +377,26 @@ export const Header = ({
                      </button>
                      <button
                         type="button"
-                        onClick={() =>
-                           setTheme(resolvedTheme === "dark" ? "light" : "dark")
-                        }
+                        onClick={cycleTheme}
                         className="flex items-center justify-between p-3 sm:p-4 rounded-xl sm:rounded-2xl border border-subtle bg-surface text-body hover:text-primary hover:border-primary/50 transition-all duration-200 cursor-pointer"
                         aria-label={
-                           resolvedTheme === "dark"
-                              ? dict.nav.themeLight
-                              : dict.nav.themeDark
+                           theme === "system"
+                              ? dict.nav.themeSystem
+                              : resolvedTheme === "dark"
+                                ? dict.nav.themeLight
+                                : dict.nav.themeDark
                         }
                      >
                         <Typography variant="body" as="span" weight="bold">
-                           {resolvedTheme === "dark"
-                              ? dict.nav.themeLight
-                              : dict.nav.themeDark}
+                           {theme === "system"
+                              ? dict.nav.themeSystem
+                              : resolvedTheme === "dark"
+                                ? dict.nav.themeLight
+                                : dict.nav.themeDark}
                         </Typography>
-                        {resolvedTheme === "dark" ? (
+                        {theme === "system" ? (
+                           <MdBrightnessAuto className="size-4 sm:size-5 opacity-50" />
+                        ) : resolvedTheme === "dark" ? (
                            <MdLightMode className="size-4 sm:size-5 opacity-50" />
                         ) : (
                            <MdDarkMode className="size-4 sm:size-5 opacity-50" />
