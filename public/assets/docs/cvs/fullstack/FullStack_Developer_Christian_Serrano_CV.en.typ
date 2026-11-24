@@ -8,7 +8,7 @@
   "en",
 )[
   == Profile
-  Full-stack software engineer with experience building production web and mobile applications. I design and implement solutions to automate processes and improve performance.
+  Full-stack software engineer designing and building production web and mobile apps to automate processes and improve performance. I also have experience with AI-assisted development workflows.
 
   == Technical Skills
   #multi-line-list(

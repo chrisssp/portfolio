@@ -19,7 +19,6 @@ CVS_DIR = os.path.dirname(os.path.abspath(__file__))
 ALIASES = {
     "java": "backend-java",
     "node": "backend-node",
-    "python": "backend-python",
     "flutter": "mobile",
     "fullstack": "fullstack",
     "software-engineer": "fullstack",

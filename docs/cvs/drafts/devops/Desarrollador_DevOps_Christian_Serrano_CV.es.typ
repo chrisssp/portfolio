@@ -1,7 +1,7 @@
-#import "../_shared/template.typ": cv-start, r2c2-entry-list, multi-line-list, single-line-entry, multi-line-text
-#import "../_shared/sections.es.typ": education, languages
-#import "../_shared/experiences.es.typ": exp-7d, exp-pepsico, exp-flacks, exp-coppel, exp-azteca
-#import "../_shared/projects.es.typ": proj-iapex, proj-7d, proj-dabetai
+#import "/public/assets/docs/cvs/_shared/template.typ": cv-start, r2c2-entry-list, multi-line-list, single-line-entry, multi-line-text
+#import "/public/assets/docs/cvs/_shared/sections.es.typ": education, languages
+#import "/public/assets/docs/cvs/_shared/experiences.es.typ": exp-7d, exp-pepsico, exp-flacks, exp-coppel, exp-azteca
+#import "/public/assets/docs/cvs/_shared/projects.es.typ": proj-iapex, proj-7d, proj-dabetai
 
 #cv-start(
   [Ingeniero DevOps | CI/CD, infraestructura y automatización],

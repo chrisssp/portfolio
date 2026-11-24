@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Compile all CVs to PDF
+# Compile public CVs to PDF
 # Usage: ./compile-all.sh
 # Requires: typst (install via: cargo install typst)
 
@@ -18,8 +18,6 @@ CVS=(
   "backend-java/Backend_Java_Christian_Serrano_CV.es"
   "backend-node/Backend_Node_Christian_Serrano_CV.en"
   "backend-node/Backend_Node_Christian_Serrano_CV.es"
-  "backend-python/Backend_Python_Christian_Serrano_CV.en"
-  "backend-python/Backend_Python_Christian_Serrano_CV.es"
   "mobile/Mobile_Developer_Christian_Serrano_CV.en"
   "mobile/Desarrollador_Móvil_Christian_Serrano_CV.es"
   "react/React_Developer_Christian_Serrano_CV.en"
@@ -28,10 +26,6 @@ CVS=(
   "frontend/Desarrollador_Frontend_Christian_Serrano_CV.es"
   "backend/Backend_Developer_Christian_Serrano_CV.en"
   "backend/Desarrollador_Backend_Christian_Serrano_CV.es"
-  "ai-ml/AI_ML_Developer_Christian_Serrano_CV.en"
-  "ai-ml/Desarrollador_AI_ML_Christian_Serrano_CV.es"
-  "devops/DevOps_Developer_Christian_Serrano_CV.en"
-  "devops/Desarrollador_DevOps_Christian_Serrano_CV.es"
 )
 
 SHARED_DIR="_shared"

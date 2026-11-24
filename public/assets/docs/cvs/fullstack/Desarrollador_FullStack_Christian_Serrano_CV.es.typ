@@ -8,7 +8,7 @@
   "es",
 )[
   == Perfil
-  Ingeniero de software full-stack con experiencia en aplicaciones web y móviles en producción. Diseño e implemento soluciones para automatizar procesos y mejorar el rendimiento.
+  Ingeniero full-stack: diseño y desarrollo aplicaciones web y móviles en producción para automatizar procesos y mejorar el rendimiento. También tengo experiencia en flujos de desarrollo asistidos por IA.
 
   == Habilidades técnicas
   #multi-line-list(

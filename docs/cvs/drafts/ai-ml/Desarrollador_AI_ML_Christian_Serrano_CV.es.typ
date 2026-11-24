@@ -1,7 +1,7 @@
-#import "../_shared/template.typ": cv-start, r2c2-entry-list, multi-line-list, single-line-entry, multi-line-text
-#import "../_shared/sections.es.typ": education, languages
-#import "../_shared/experiences.es.typ": exp-azteca, exp-7d, exp-coppel, exp-pepsico, exp-flacks
-#import "../_shared/projects.es.typ": proj-azkali, proj-iapex, proj-dabetai
+#import "/public/assets/docs/cvs/_shared/template.typ": cv-start, r2c2-entry-list, multi-line-list, single-line-entry, multi-line-text
+#import "/public/assets/docs/cvs/_shared/sections.es.typ": education, languages
+#import "/public/assets/docs/cvs/_shared/experiences.es.typ": exp-azteca, exp-7d, exp-coppel, exp-pepsico, exp-flacks
+#import "/public/assets/docs/cvs/_shared/projects.es.typ": proj-azkali, proj-iapex, proj-dabetai
 
 #cv-start(
   [Ingeniero AI/ML | Desarrollador de Sistemas Inteligentes],
