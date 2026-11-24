@@ -1,61 +1,39 @@
-#import "../_shared/template.typ": cv-start, r2c2-entry-list, multi-line-list, single-line-entry, multi-line-text
+#import "../_shared/template.typ": cv-start, r2c2-entry-list, multi-line-list, single-line-entry
 #import "../_shared/sections.typ": education, languages
-#import "../_shared/experiences.en.typ": exp-coppel, exp-azteca, exp-flacks, exp-7d, exp-pepsico
-#import "../_shared/projects.en.typ": proj-coppel, proj-azkali, proj-puntofiel
+#import "../_shared/experiences.en.typ": exp-7d, exp-pepsico
+#import "../_shared/projects.en.typ": proj-dabetai, proj-puntofiel
 
 #cv-start(
-  [Mobile Developer | React Native Engineer],
+  [Mobile Developer | React Native and Expo],
   "en",
 )[
   == Profile
-  Mobile developer with experience building production software, specialized in React Native and Expo. Experienced building cross-platform applications from concept to deployment — with focus on native performance, smooth UI/UX, and seamless backend integration. Proven ability to deliver production-ready mobile solutions under tight deadlines. Experienced in Linux environments and AI-augmented development workflows.
+  Software developer building cross-platform mobile apps with React Native and Expo. I connect mobile interfaces to backend services to make everyday tasks easier. I also have experience with AI-assisted development workflows.
 
   == Technical Skills
   #multi-line-list(
-    single-line-entry([*Mobile:*], [React Native, Expo, TypeScript, TailwindCSS, GlueStack, Nativewind, Kotlin], []),
-    single-line-entry([*Frontend:*], [React, Angular], []),
-    single-line-entry([*Backend & APIs:*], [Node.js, Java, Python, REST APIs, Supabase], []),
-    single-line-entry([*Databases:*], [PostgreSQL, MongoDB, Firebase], []),
-    single-line-entry([*Tools & OS:*], [Git, GitHub, Linux, Figma, Docker, Docker Compose, EAS Build, CI/CD, GitHub Actions, Fastlane, Jest], []),
-    single-line-entry([*Methodologies:*], [Agile, Scrum, Kanban, XP, Design Thinking], []),
-    single-line-entry([*Familiar with:*], [.NET, MySQL, Firebase, SQL Server, AWS, Azure, Vercel, Netlify], [])
+    single-line-entry([*Frontend & Mobile:*], [React Native, Expo, TypeScript, React, Ionic, TanStack Query, Zustand], []),
+    single-line-entry([*Backend:*], [Node.js (NestJS, Express), REST APIs, Supabase], []),
+    single-line-entry([*Data & Infrastructure:*], [PostgreSQL, MongoDB, Docker, Docker Compose, CI/CD, GitHub Actions], []),
+    single-line-entry([*Tools & OS:*], [Git, GitHub, Linux, Figma, Claude Code, OpenCode, MCP], []),
+    single-line-entry([*Familiar with:*], [.NET, Python (FastAPI, Django), SQL Server, MySQL], [])
   )
 
   == Professional Experience
   #r2c2-entry-list(
     (
-      ..exp-coppel,
-      list-items: (
-        [Built *Coppel Nexus*, a React Native + Expo mobile app for field collaborators to register micro-businesses on-site.],
-        [Selected among 1,400+ participants nationwide for the on-site phase of Talent Land 2025.],
-        [Managed the team by strictly implementing *XP* and *Kanban* methodologies in a 72-hour sprint.],
-      )
-    ),
-    (
-      ..exp-azteca,
-      list-items: (
-        [Led the development of *Azkali*, a React Native AI copilot with conversational interface and behavioral economics engine.],
-        [Selected among 1,500 participants nationwide for the on-site phase of Talent Land 2026.],
-        [Architected the cross-platform experience using *Expo*, *Nativewind*, and *Supabase* in a 48-hour sprint.],
-      )
-    ),
-    (
-      ..exp-flacks,
-      list-items: (
-        [Deployed *Flack's Cut and Connect*, a complete mobile + web ecosystem automating 100% of appointment scheduling.],
-        [Built a native Android app (Java) and a hybrid mobile app (Ionic) for the barber shop's digital platform.],
-      )
-    ),
-    (
       ..exp-7d,
       list-items: (
-        [Led the evolution of *7D-Compass*, reducing operational time by *95%* and reconciling *\$5.5M USD* in transactions.],
+        [Led the evolution of *7D-Compass* (Angular/Node.js/PostgreSQL), automating payment reconciliation and reducing operational time by *95%*.],
+        [Optimized frontend performance (*3.2x* TTI) and strengthened system security using *JWT/Bcrypt* following *OWASP* standards.],
+        [Implemented a centralized audit engine to reconcile *\$5.5M USD* in transactions, detecting critical financial discrepancies through validation logic.],
       )
     ),
     (
       ..exp-pepsico,
       list-items: (
-        [Developed a centralized web app processing *+100k records*, reducing manual errors to zero.],
+        [Built *Master Template Rutas Power App* (Angular/MongoDB), replacing Excel workflows and cutting processing time by *70%*.],
+        [Automated processing for more than *100k records*.],
       )
     )
   )
@@ -63,26 +41,17 @@
   == Featured Projects
   #r2c2-entry-list(
     (
-      ..proj-coppel([_React Native, Expo, MongoDB, Express_]),
+      ..proj-dabetai([_React Native, Expo, NestJS, Wearables_]),
       list-items: (
-        [Field-ready mobile app for micro-business referral and onboarding for Coppel's national network.],
-        [Real-time tracking of collaborator routes, progress, and referral status.],
-      ),
-    ),
-    (
-      ..proj-azkali([_React Native, Expo, Supabase, Gemini AI_]),
-      list-items: (
-        [Behavioral AI copilot with conversational interface for financial coaching targeting Gen Z.],
-        [Cross-platform mobile experience built with Expo and Nativewind for native-quality UI.],
+        [Built a mobile app for patients to log glucose and meals and synchronize biometric data from wearables in real time.],
       ),
     ),
     (
       ..proj-puntofiel([_React Native, Expo, Supabase, TanStack Query, Zustand_]),
       list-items: (
-        [Loyalty app for local businesses with QR-based rewards and coupon system.],
-        [Implemented granular data security using PostgreSQL Row Level Security.],
-      )
-    )
+        [Built mobile flows for customers to earn points by scanning QR codes and redeem rewards, with separate tools for business owners.],
+      ),
+    ),
   )
 
   #education

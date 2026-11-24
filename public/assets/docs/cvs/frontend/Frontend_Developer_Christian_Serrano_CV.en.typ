@@ -1,25 +1,22 @@
-#import "../_shared/template.typ": cv-start, r2c2-entry-list, multi-line-list, single-line-entry, multi-line-text
+#import "../_shared/template.typ": cv-start, r2c2-entry-list, multi-line-list, single-line-entry
 #import "../_shared/sections.typ": education, languages
-#import "../_shared/experiences.en.typ": exp-7d, exp-coppel, exp-azteca, exp-pepsico, exp-flacks
-#import "../_shared/projects.en.typ": proj-iapex, proj-dabetai, proj-7d
+#import "../_shared/experiences.en.typ": exp-7d, exp-pepsico
+#import "../_shared/projects.en.typ": proj-iapex, proj-puntofiel
 
 #cv-start(
   [Frontend Developer | Angular and React],
   "en",
 )[
   == Profile
-  Frontend engineer with experience building production software, specialized in Angular, React, and TypeScript. Experienced building enterprise-grade web applications and cross-platform mobile experiences across multiple frontend ecosystems. Strong foundation in reactive architectures, state management, component-driven design, and responsive UI. Focused on delivering intuitive, performant, and accessible user interfaces. Experienced in Linux environments and AI-augmented development workflows.
+  Frontend developer with experience building production web applications and using Angular and React across web and mobile projects. I focus on responsive interfaces and fast load times. I also have experience with AI-assisted development workflows.
 
   == Technical Skills
   #multi-line-list(
-    single-line-entry([*Frontend:*], [Angular, React, React Native, TypeScript, RxJS, TailwindCSS, HTML/CSS, Next.js, Astro, Angular Material, Performance, Web Vitals, SEO], []),
-    single-line-entry([*Mobile:*], [Ionic, Capacitor, Expo], []),
-    single-line-entry([*State & Data:*], [NgRx, Redux, Zustand, TanStack Query, REST APIs, Supabase], []),
-    single-line-entry([*Backend:*], [Node.js (Express, NestJS), Java (Spring Boot), Python, REST APIs], []),
-    single-line-entry([*Databases:*], [PostgreSQL, MongoDB], []),
-    single-line-entry([*Tools & OS:*], [Git, GitHub, Linux, Figma, Docker, Docker Compose, CI/CD, GitHub Actions, Vercel, Netlify, Jest, Cypress], []),
-    single-line-entry([*Methodologies:*], [Agile, Scrum, Kanban, XP, Design Thinking, SDD], []),
-    single-line-entry([*Familiar with:*], [.NET, Kotlin, MySQL, Firebase, SQL Server, AWS, Azure, GraphQL], [])
+    single-line-entry([*Frontend & Mobile:*], [Angular, React, TypeScript, React Native, Ionic, TailwindCSS, Performance, Web Vitals, SEO], []),
+    single-line-entry([*Backend:*], [Node.js (NestJS, Express), Java (Spring Boot), REST APIs, Supabase], []),
+    single-line-entry([*Data & Infrastructure:*], [PostgreSQL, MongoDB, Docker, Docker Compose, CI/CD, GitHub Actions], []),
+    single-line-entry([*Tools & OS:*], [Git, GitHub, Linux, Figma, Claude Code, OpenCode, MCP, Vercel, Netlify], []),
+    single-line-entry([*Familiar with:*], [.NET, Python (FastAPI, Django), SQL Server, MySQL], [])
   )
 
   == Professional Experience
@@ -28,39 +25,15 @@
       ..exp-7d,
       list-items: (
         [Led the evolution of *7D-Compass* (Angular/Node.js/PostgreSQL), automating payment reconciliation and reducing operational time by *95%*.],
-        [Optimized Angular frontend performance (*3.2x* TTI) through lazy loading, change detection optimization, and bundle analysis.],
-        [Designed a centralized audit engine reconciling *\$5.5M USD* in transactions with interactive dashboards.],
-      )
-    ),
-    (
-      ..exp-coppel,
-      list-items: (
-        [Built *Coppel Nexus*, a full-stack React + React Native ecosystem for gamified referral management in a 72-hour sprint.],
-        [Selected among 1,400+ participants nationwide for the on-site phase of Talent Land 2025.],
-        [Managed the team by strictly implementing *XP* and *Kanban* methodologies.],
-      )
-    ),
-    (
-      ..exp-azteca,
-      list-items: (
-        [Led the development of *Azkali* during a *48-hour* sprint, a React Native AI copilot with Gemini integration.],
-        [Selected among 1,500 participants nationwide for the on-site phase of Talent Land 2026.],
-        [Architected the multi-platform ecosystem using *React Native* (Expo) and *Supabase*.],
+        [Optimized frontend performance (*3.2x* TTI) and strengthened system security using *JWT/Bcrypt* following *OWASP* standards.],
+        [Implemented a centralized audit engine to reconcile *\$5.5M USD* in transactions, detecting critical financial discrepancies through validation logic.],
       )
     ),
     (
       ..exp-pepsico,
       list-items: (
-        [Developed *Master Template Rutas Power App* (Angular/MongoDB), a centralized web application replacing legacy Excel workflows.],
-        [Automated processing of *+100k records*, reducing manual errors to zero.],
-        [Designed the Angular architecture optimizing processing time by 70% through full-stack automation.],
-      )
-    ),
-    (
-      ..exp-flacks,
-      list-items: (
-        [Deployed *Flack's Cut and Connect*, a complete digital ecosystem (React-based Web and Mobile), automating 100% of appointments.],
-        [Built responsive interfaces with React and integrated with a Java (Spring Boot) REST API.],
+        [Built *Master Template Rutas Power App* (Angular/MongoDB), replacing Excel workflows and cutting processing time by *70%*.],
+        [Automated processing for more than *100k records*.],
       )
     )
   )
@@ -68,29 +41,17 @@
   == Featured Projects
   #r2c2-entry-list(
     (
-      ..proj-iapex([_Angular, Ionic, Spring Boot, PostgreSQL, AI_]),
+      ..proj-iapex([_Angular, React, Ionic, Spring Boot_]),
       list-items: (
-        [Hybrid AI ecosystem for locating missing patients in healthcare institutions.],
-        [Built cross-platform frontend with Angular web app and Ionic mobile app.],
-        [Implemented a hybrid information fusion engine (Facial recognition + Textual).],
+        [Built an Angular portal for hospital staff and a React/Ionic interface for families searching for missing patients.],
       ),
     ),
     (
-      ..proj-dabetai([_React Native, NestJS, Python, Wearables_]),
+      ..proj-puntofiel([_React Native, Expo, Supabase, TanStack Query, Zustand_]),
       list-items: (
-        [Preventive diabetes platform connecting wearables with medical supervision.],
-        [Developed cross-platform mobile frontend with real-time health data visualization.],
-        [Improved physician-patient response efficiency by *40%* through intuitive alert interfaces.],
+        [Built role-based interfaces for customers to redeem QR rewards and for business owners to manage promotions and staff.],
       ),
     ),
-    (
-      ..proj-7d([_Angular, Node.js, PostgreSQL_]),
-      list-items: (
-        [Platform for payment reconciliation and operational management in construction.],
-        [Optimized frontend performance (3.2x TTI) through Angular best practices and lazy loading.],
-        [Reduced operational time by 95% and reconciled \$5.5M USD in transactions.],
-      )
-    )
   )
 
   #education

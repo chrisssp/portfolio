@@ -1,24 +1,22 @@
-#import "../_shared/template.typ": cv-start, r2c2-entry-list, multi-line-list, single-line-entry, multi-line-text
+#import "../_shared/template.typ": cv-start, r2c2-entry-list, multi-line-list, single-line-entry
 #import "../_shared/sections.typ": education, languages
-#import "../_shared/experiences.en.typ": exp-7d, exp-coppel, exp-azteca, exp-pepsico, exp-flacks
-#import "../_shared/projects.en.typ": proj-7d, proj-coppel, proj-iapex
+#import "../_shared/experiences.en.typ": exp-7d, exp-pepsico
+#import "../_shared/projects.en.typ": proj-dabetai, proj-puntofiel
 
 #cv-start(
   [Backend Engineer | Node.js and TypeScript],
   "en",
 )[
   == Profile
-  Backend engineer with experience building production software, specialized in Node.js, TypeScript, and API architecture. Experienced designing REST APIs, database schemas, and backend systems for financial, logistics, and enterprise applications. Focused on clean architecture, performance optimization, and secure, maintainable code. Experienced in Linux environments and AI-augmented development workflows.
+  Backend engineer with experience building production software with Node.js and TypeScript. I develop APIs and validation logic to automate workflows and keep data consistent. I also have experience with AI-assisted development workflows.
 
   == Technical Skills
   #multi-line-list(
-    single-line-entry([*Backend:*], [Node.js, Express, NestJS, TypeScript, Java (Spring Boot), Python (Django, FastAPI), REST APIs, GraphQL, Microservices], []),
-    single-line-entry([*Databases:*], [PostgreSQL, MongoDB, Supabase, Firebase], []),
-    single-line-entry([*Infrastructure:*], [Docker, Docker Compose, Git, Linux, CI/CD, GitHub Actions, Jest, Supertest], []),
-    single-line-entry([*Frontend:*], [React, Angular, TypeScript (integration context)], []),
-    single-line-entry([*Tools:*], [Git, GitHub, Linux, Figma, OWASP security practices], []),
-    single-line-entry([*Methodologies:*], [Agile, Scrum, Kanban, XP, Design Thinking, SDD], []),
-    single-line-entry([*Familiar with:*], [.NET, Kotlin, MySQL, Firebase, SQL Server, AWS, Azure, Vercel, Netlify], [])
+    single-line-entry([*Backend:*], [Node.js (NestJS, Express), TypeScript, REST APIs, Java (Spring Boot), Supabase], []),
+    single-line-entry([*Frontend & Mobile:*], [Angular, React Native], []),
+    single-line-entry([*Data & Infrastructure:*], [PostgreSQL, MongoDB, Docker, Docker Compose, CI/CD, GitHub Actions], []),
+    single-line-entry([*Tools & OS:*], [Git, GitHub, Linux, Claude Code, OpenCode, MCP], []),
+    single-line-entry([*Familiar with:*], [.NET, Python (FastAPI, Django), SQL Server, MySQL], [])
   )
 
   == Professional Experience
@@ -26,38 +24,16 @@
     (
       ..exp-7d,
       list-items: (
-        [Led the evolution of *7D-Compass* (Node.js/PostgreSQL), automating payment reconciliation and reducing operational time by *95%*.],
-        [Implemented a centralized audit engine reconciling *\$5.5M USD* in transactions through complex validation logic.],
-        [Optimized system security using *JWT/Bcrypt* following *OWASP* standards.],
-      )
-    ),
-    (
-      ..exp-coppel,
-      list-items: (
-        [Architected and built the backend for *Coppel Nexus* using Express, MongoDB, and Firebase for real-time referral tracking.],
-        [Selected among 1,400+ participants nationwide for the on-site phase of Talent Land 2025.],
-        [Designed the API schema and database structure to support mobile + web clients simultaneously.],
-      )
-    ),
-    (
-      ..exp-azteca,
-      list-items: (
-        [Led the development of *Azkali*'s backend, orchestrating Gemini AI logic with Supabase for real-time storage and RLS-protected database.],
-        [Selected among 1,500 participants nationwide for the on-site phase of Talent Land 2026.],
+        [Led the evolution of *7D-Compass* (Node.js/PostgreSQL/Angular), automating payment reconciliation and reducing operational time by *95%*.],
+        [Implemented a centralized audit engine to reconcile *\$5.5M USD* in transactions, detecting critical financial discrepancies through validation logic.],
+        [Strengthened system security using *JWT/Bcrypt* following *OWASP* standards and optimized frontend performance (*3.2x* TTI).],
       )
     ),
     (
       ..exp-pepsico,
       list-items: (
-        [Developed *Master Template Rutas Power App*, automating processing of *+100k records* and reducing manual errors to zero.],
-        [Optimized processing time by 70% through backend automation and database optimization.],
-      )
-    ),
-    (
-      ..exp-flacks,
-      list-items: (
-        [Built a REST API with Java (Spring Boot) and PostgreSQL to centralize inventory, sales, and appointment data.],
-        [Deployed a full digital ecosystem (Web & Mobile) backed by a unified API layer.],
+        [Built *Master Template Rutas Power App* (Angular/MongoDB), replacing Excel workflows and cutting processing time by *70%*.],
+        [Automated processing for more than *100k records*.],
       )
     )
   )
@@ -65,26 +41,17 @@
   == Featured Projects
   #r2c2-entry-list(
     (
-      ..proj-7d([_Node.js, PostgreSQL, Angular_]),
+      ..proj-dabetai([_Node.js, NestJS, PostgreSQL_]),
       list-items: (
-        [Backend system for payment reconciliation and operational management in construction.],
-        [Reduced operational time by 95% through automated audit engine and validation logic.],
+        [Built the NestJS REST API handling authentication, patient management, and clinical data integration across the platform.],
       ),
     ),
     (
-      ..proj-coppel([_Express, MongoDB, Firebase, React, React Native_]),
+      ..proj-puntofiel([_Supabase, PostgreSQL, React Native_]),
       list-items: (
-        [Backend API for gamified referral ecosystem supporting mobile + web frontends.],
-        [Real-time referral tracking, user management, and route optimization for field collaborators.],
+        [Implemented PostgreSQL row-level security (RLS) in a loyalty app with QR-based rewards and coupons for local businesses.],
       ),
     ),
-    (
-      ..proj-iapex([_Node.js, Python, PostgreSQL, AI_]),
-      list-items: (
-        [Hybrid AI ecosystem for locating missing patients in healthcare institutions.],
-        [Multi-language backend integrating facial recognition and textual search.],
-      )
-    )
   )
 
   #education

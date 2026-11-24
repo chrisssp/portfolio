@@ -1,65 +1,39 @@
-#import "../_shared/template.typ": cv-start, r2c2-entry-list, multi-line-list, single-line-entry, multi-line-text
+#import "../_shared/template.typ": cv-start, r2c2-entry-list, multi-line-list, single-line-entry
 #import "../_shared/sections.es.typ": education, languages
-#import "../_shared/experiences.es.typ": exp-coppel, exp-azteca, exp-7d, exp-pepsico, exp-flacks
-#import "../_shared/projects.es.typ": proj-azkali, proj-coppel, proj-puntofiel
+#import "../_shared/experiences.es.typ": exp-7d, exp-pepsico
+#import "../_shared/projects.es.typ": proj-puntofiel, proj-iapex
 
 #cv-start(
   [Desarrollador React | Frontend y Móvil],
   "es",
 )[
   == Perfil
-  Ingeniero frontend con experiencia construyendo software en producción, especializado en React, React Native y TypeScript. Experiencia construyendo aplicaciones web responsivas y experiencias móviles cross-platform con arquitectura de componentes y manejo de estado moderno. Enfocado en rendimiento, código limpio y traducir requerimientos de negocio en interfaces de usuario intuitivas. Con experiencia en entornos Linux y flujos de desarrollo aumentados por IA.
+  Desarrollador de interfaces web y móviles con React y React Native. Diseño pantallas claras y fáciles de usar. También tengo experiencia en flujos de desarrollo asistidos por IA.
 
   == Habilidades técnicas
   #multi-line-list(
-    single-line-entry([*Frontend y Móvil:*], [React, React Native, TypeScript, TailwindCSS, Expo, Next.js, Redux, Performance, Web Vitals, SEO], []),
-    single-line-entry([*Estado y datos:*], [Zustand, Redux, TanStack Query, Supabase, Firebase], []),
-    single-line-entry([*Backend:*], [Node.js (Express, NestJS), Java (Spring Boot), Python, APIs REST], []),
-    single-line-entry([*Bases de datos:*], [PostgreSQL, MongoDB], []),
-    single-line-entry([*Herramientas:*], [Git, GitHub, Linux, Figma, Docker, Docker Compose, CI/CD, GitHub Actions, Vercel, Netlify, Jest, Cypress], []),
-    single-line-entry([*Metodologías:*], [Agile, Scrum, Kanban, XP, Design Thinking, SDD], []),
-    single-line-entry([*Familiarizado con:*], [.NET, Kotlin, MySQL, Firebase, SQL Server, AWS, Azure, GraphQL], [])
+    single-line-entry([*Frontend y móvil:*], [React, React Native, TypeScript, Expo, Ionic, TailwindCSS, TanStack Query, Zustand, Performance, Web Vitals], []),
+    single-line-entry([*Backend:*], [Node.js (NestJS, Express), APIs REST, Supabase], []),
+    single-line-entry([*Datos e infraestructura:*], [PostgreSQL, MongoDB, Docker, Docker Compose, CI/CD, GitHub Actions], []),
+    single-line-entry([*Herramientas y OS:*], [Git, GitHub, Linux, Figma, Claude Code, OpenCode, MCP, Vercel, Netlify], []),
+    single-line-entry([*Familiarizado con:*], [.NET, Python (FastAPI, Django), SQL Server, MySQL], [])
   )
 
   == Experiencia profesional
   #r2c2-entry-list(
     (
-      ..exp-coppel,
-      list-items: (
-        [Construí *Coppel Nexus*, un ecosistema full-stack React + React Native para referidos gamificados en un sprint de 72 horas.],
-        [Seleccionados entre más de 1,400 participantes a nivel nacional para la fase presencial de Talent Land 2025.],
-        [Dirigí al equipo implementando estrictamente metodologías *XP* y *Kanban*.],
-      )
-    ),
-    (
-      ..exp-azteca,
-      list-items: (
-        [Lideré el desarrollo de *Azkali* en un sprint de *48 horas*, un copiloto con IA en React Native con integración Gemini.],
-        [Seleccionados entre 1,500 participantes de todo el país para la fase presencial de Talent Land 2026.],
-        [Arquitecté el ecosistema multiplataforma usando *React Native* (Expo) y *Supabase*.],
-      )
-    ),
-    (
       ..exp-7d,
       list-items: (
-        [Lideré la evolución de *7D-Compass* (Angular/Node.js/PostgreSQL), automatizando la conciliación de pagos y reduciendo el tiempo operativo en un *95%*.],
-        [Implementé un motor de auditoría centralizado para conciliar *\$5.5M USD* en transacciones.],
-        [Optimicé rendimiento frontend (*3.2x* TTI) y fortalecí seguridad con *JWT/Bcrypt* siguiendo *OWASP*.],
+        [Lideré la evolución de *7D-Compass* (Angular/Node.js/PostgreSQL) automatizando la conciliación de pagos y reduciendo el tiempo operativo en un *95%*.],
+        [Optimicé el rendimiento del frontend (*3.2x* TTI) y fortalecí la seguridad del sistema mediante *JWT/Bcrypt* siguiendo estándares *OWASP*.],
+        [Implementé un motor de auditoría centralizado para conciliar *\$5.5M USD* en transacciones, detectando discrepancias financieras críticas mediante lógica de validación.],
       )
     ),
     (
       ..exp-pepsico,
       list-items: (
-        [Desarrollé *Master Template Rutas Power App*, una Web App (Angular/MongoDB) reemplazando flujos legacy en Excel.],
-        [Automaticé el procesamiento de *+100k registros*, reduciendo errores manuales a cero.],
-        [Optimicé el tiempo de procesamiento en un 70% mediante automatización full-stack.],
-      )
-    ),
-    (
-      ..exp-flacks,
-      list-items: (
-        [Desplegué *Flack's Cut and Connect*, un ecosistema digital completo (Web y móvil con React) automatizando el 100% de las citas.],
-        [Construí una API REST con Java (Spring Boot) y PostgreSQL para centralizar inventario y ventas.],
+        [Desarrollé *Master Template Rutas Power App* (Angular/MongoDB), que reemplazó flujos en Excel y redujo el tiempo de procesamiento en un *70%*.],
+        [Automaticé el procesamiento de más de *100k registros*.],
       )
     )
   )
@@ -67,29 +41,17 @@
   == Proyectos destacados
   #r2c2-entry-list(
     (
-      ..proj-azkali([_React Native, Supabase, Gemini IA_]),
+      ..proj-puntofiel([_React Native, Expo, TanStack Query, Zustand, Supabase_]),
       list-items: (
-        [Copiloto de IA conductual que genera fricción cognitiva en compras impulsivas mostrando costos en horas de trabajo.],
-        [Ecosistema multiplataforma móvil construido en un sprint de 48 horas.],
-        [Integré Gemini 2.5 Flash-Lite para análisis de gastos en tiempo real con mecánicas de gamificación.],
+        [Desarrollé pantallas por rol en React Native para recompensas y administración de negocios con TanStack Query y Zustand.],
       ),
     ),
     (
-      ..proj-coppel([_React, React Native, MongoDB, Firebase, Express_]),
+      ..proj-iapex([_React, Ionic, TailwindCSS, Spring Boot_]),
       list-items: (
-        [Ecosistema de referidos gamificado con app móvil para campo y portal web de administración.],
-        [Arquitecté un sistema de tres capas: móvil (React Native), web (React) y backend.],
-        [Aceleré el registro de microempresas para la red nacional de Coppel.],
+        [Desarrollé una interfaz en React e Ionic para que las familias envíen descripciones y consulten coincidencias de pacientes ordenadas por similitud.],
       ),
     ),
-    (
-      ..proj-puntofiel([_React Native, Expo, Supabase, TanStack Query, Zustand_]),
-      list-items: (
-        [App de fidelización para negocios locales con sistema de recompensas y cupones QR.],
-        [Implementé seguridad de datos granular usando Row Level Security de PostgreSQL.],
-        [Diseñé interfaz escalable centrada en productividad del comerciante y agilidad del cliente.],
-      )
-    )
   )
 
   #education

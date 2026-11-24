@@ -1,61 +1,39 @@
-#import "../_shared/template.typ": cv-start, r2c2-entry-list, multi-line-list, single-line-entry, multi-line-text
+#import "../_shared/template.typ": cv-start, r2c2-entry-list, multi-line-list, single-line-entry
 #import "../_shared/sections.es.typ": education, languages
-#import "../_shared/experiences.es.typ": exp-coppel, exp-azteca, exp-flacks, exp-7d, exp-pepsico
-#import "../_shared/projects.es.typ": proj-coppel, proj-azkali, proj-puntofiel
+#import "../_shared/experiences.es.typ": exp-7d, exp-pepsico
+#import "../_shared/projects.es.typ": proj-dabetai, proj-puntofiel
 
 #cv-start(
-  [Desarrollador Móvil | React Native],
+  [Desarrollador Móvil | React Native y Expo],
   "es",
 )[
   == Perfil
-  Desarrollador móvil con experiencia construyendo software en producción, especializado en React Native y Expo. Experiencia construyendo aplicaciones cross-platform desde el concepto hasta el deployment, con foco en rendimiento nativo, UI/UX fluida e integración seamless con servicios backend. Capacidad comprobada de entregar apps funcionales bajo plazos ajustados. Con experiencia en entornos Linux y flujos de desarrollo aumentados por IA.
+  Desarrollador de software que crea aplicaciones móviles multiplataforma con React Native y Expo. Integro interfaces móviles con servicios backend para facilitar tareas cotidianas. También tengo experiencia en flujos de desarrollo asistidos por IA.
 
   == Habilidades técnicas
   #multi-line-list(
-    single-line-entry([*Móvil:*], [React Native, Expo, TypeScript, TailwindCSS, GlueStack, Nativewind, Kotlin], []),
-    single-line-entry([*Frontend:*], [React, Angular], []),
-    single-line-entry([*Backend y APIs:*], [Node.js, Java, Python, APIs REST, Supabase], []),
-    single-line-entry([*Bases de datos:*], [PostgreSQL, MongoDB, Firebase], []),
-    single-line-entry([*Herramientas:*], [Git, GitHub, Linux, Figma, Docker, Docker Compose, EAS Build, CI/CD, GitHub Actions, Fastlane, Jest], []),
-    single-line-entry([*Metodologías:*], [Agile, Scrum, Kanban, XP, Design Thinking], []),
-    single-line-entry([*Familiarizado con:*], [.NET, MySQL, Firebase, SQL Server, AWS, Azure, Vercel, Netlify], [])
+    single-line-entry([*Frontend y móvil:*], [React Native, Expo, TypeScript, React, Ionic, TanStack Query, Zustand], []),
+    single-line-entry([*Backend:*], [Node.js (NestJS, Express), APIs REST, Supabase], []),
+    single-line-entry([*Datos e infraestructura:*], [PostgreSQL, MongoDB, Docker, Docker Compose, CI/CD, GitHub Actions], []),
+    single-line-entry([*Herramientas y OS:*], [Git, GitHub, Linux, Figma, Claude Code, OpenCode, MCP], []),
+    single-line-entry([*Familiarizado con:*], [.NET, Python (FastAPI, Django), SQL Server, MySQL], [])
   )
 
   == Experiencia profesional
   #r2c2-entry-list(
     (
-      ..exp-coppel,
-      list-items: (
-        [Construí *Coppel Nexus*, una app React Native + Expo para que colaboradores en campo registren microempresas in-situ.],
-        [Seleccionados entre más de 1,400 participantes a nivel nacional para la fase presencial de Talent Land 2025.],
-        [Dirigí al equipo aplicando estrictamente metodologías *XP* y *Kanban* en un sprint de 72 horas.],
-      )
-    ),
-    (
-      ..exp-azteca,
-      list-items: (
-        [Lideré el desarrollo de *Azkali*, un copiloto de IA con interfaz conversacional y motor de economía conductual.],
-        [Seleccionados entre 1,500 participantes de todo el país para la fase presencial de Talent Land 2026.],
-        [Arquitecté la experiencia multiplataforma usando *Expo*, *Nativewind* y *Supabase* en un sprint de 48 horas.],
-      )
-    ),
-    (
-      ..exp-flacks,
-      list-items: (
-        [Desplegué *Flack's Cut and Connect*, un ecosistema móvil + web completo automatizando el 100% de las citas.],
-        [Construí una app nativa Android (Java) y una app híbrida (Ionic) para la plataforma digital de la barbería.],
-      )
-    ),
-    (
       ..exp-7d,
       list-items: (
-        [Lideré la evolución de plataforma web reduciendo tiempo operativo en *95%* y conciliando *\$5.5M USD* en transacciones.],
+        [Lideré la evolución de *7D-Compass* (Angular/Node.js/PostgreSQL) automatizando la conciliación de pagos y reduciendo el tiempo operativo en un *95%*.],
+        [Optimicé el rendimiento del frontend (*3.2x* TTI) y fortalecí la seguridad del sistema mediante *JWT/Bcrypt* siguiendo estándares *OWASP*.],
+        [Implementé un motor de auditoría centralizado para conciliar *\$5.5M USD* en transacciones, detectando discrepancias financieras críticas mediante lógica de validación.],
       )
     ),
     (
       ..exp-pepsico,
       list-items: (
-        [Desarrollé una web app procesando *+100k registros*, reduciendo errores manuales a cero.],
+        [Desarrollé *Master Template Rutas Power App* (Angular/MongoDB), que reemplazó flujos en Excel y redujo el tiempo de procesamiento en un *70%*.],
+        [Automaticé el procesamiento de más de *100k registros*.],
       )
     )
   )
@@ -63,26 +41,17 @@
   == Proyectos destacados
   #r2c2-entry-list(
     (
-      ..proj-coppel([_React Native, Expo, MongoDB, Express_]),
+      ..proj-dabetai([_React Native, Expo, NestJS, Wearables_]),
       list-items: (
-        [App móvil para referidos y registro de microempresas en campo para la red nacional de Coppel.],
-        [Seguimiento en tiempo real de rutas de colaboradores, progreso y estado de referidos.],
-      ),
-    ),
-    (
-      ..proj-azkali([_React Native, Expo, Supabase, Gemini IA_]),
-      list-items: (
-        [Copiloto de IA conductual con interfaz conversacional para coaching financiero para Gen Z.],
-        [Experiencia móvil multiplataforma con Expo y Nativewind para UI de calidad nativa.],
+        [Desarrollé una app móvil para que los pacientes registren glucosa y comidas y sincronicen datos biométricos de wearables en tiempo real.],
       ),
     ),
     (
       ..proj-puntofiel([_React Native, Expo, Supabase, TanStack Query, Zustand_]),
       list-items: (
-        [App de fidelización para negocios locales con sistema QR de recompensas y cupones.],
-        [Implementé seguridad granular con Row Level Security de PostgreSQL.],
-      )
-    )
+        [Desarrollé flujos móviles para acumular puntos escaneando códigos QR y canjear recompensas, con herramientas separadas para los dueños de negocios.],
+      ),
+    ),
   )
 
   #education

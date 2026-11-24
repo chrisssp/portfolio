@@ -1,25 +1,22 @@
-#import "../_shared/template.typ": cv-start, r2c2-entry-list, multi-line-list, single-line-entry, multi-line-text
+#import "../_shared/template.typ": cv-start, r2c2-entry-list, multi-line-list, single-line-entry
 #import "../_shared/sections.es.typ": education, languages
-#import "../_shared/experiences.es.typ": exp-7d, exp-pepsico, exp-coppel, exp-azteca, exp-flacks
-#import "../_shared/projects.es.typ": proj-mtrpa, proj-iapex, proj-7d
+#import "../_shared/experiences.es.typ": exp-7d, exp-pepsico
+#import "../_shared/projects.es.typ": proj-iapex, proj-dabetai
 
 #cv-start(
   [Desarrollador Angular | Ingeniero Frontend],
   "es",
 )[
   == Perfil
-  Ingeniero frontend con experiencia construyendo software en producción, especializado en Angular, TypeScript e Ionic. Experiencia construyendo aplicaciones web empresariales con manejo de estado complejo y arquitecturas reactivas impulsadas por RxJS. Enfocado en soluciones frontend modulares, testeables y escalables para aplicaciones de negocio intensivas en datos. Con experiencia en entornos Linux y flujos de desarrollo aumentados por IA.
+  Ingeniero frontend con experiencia en aplicaciones web en producción con Angular y TypeScript. Desarrollo interfaces que simplifican procesos de negocio y mejoran el rendimiento. También tengo experiencia en flujos de desarrollo asistidos por IA.
 
   == Habilidades técnicas
   #multi-line-list(
-    single-line-entry([*Frontend:*], [Angular, TypeScript, RxJS, TailwindCSS, HTML/CSS, Angular Material, Performance, Web Vitals, SEO, Angular Universal], []),
-    single-line-entry([*Móvil:*], [Ionic, Capacitor], []),
-    single-line-entry([*Estado y datos:*], [NgRx, Redux, Angular Router, APIs REST], []),
-    single-line-entry([*Backend:*], [Node.js (Express, NestJS), Java (Spring Boot), Python, APIs REST], []),
-    single-line-entry([*Bases de datos:*], [PostgreSQL, MongoDB], []),
-    single-line-entry([*Herramientas:*], [Git, GitHub, Linux, Figma, Docker, Docker Compose, CI/CD, GitHub Actions, Vercel, Netlify, Jest, Karma, Jasmine], []),
-    single-line-entry([*Metodologías:*], [Agile, Scrum, Kanban, XP, Design Thinking, SDD], []),
-    single-line-entry([*Familiarizado con:*], [.NET, Kotlin, MySQL, Firebase, SQL Server, AWS, Azure, GraphQL], [])
+    single-line-entry([*Frontend y móvil:*], [Angular, TypeScript, Ionic, TailwindCSS, Performance, Web Vitals, SEO], []),
+    single-line-entry([*Backend:*], [Node.js (NestJS, Express), Java (Spring Boot), APIs REST], []),
+    single-line-entry([*Datos e infraestructura:*], [PostgreSQL, MongoDB, Docker, Docker Compose, CI/CD, GitHub Actions], []),
+    single-line-entry([*Herramientas y OS:*], [Git, GitHub, Linux, Figma, Claude Code, OpenCode, MCP, Vercel, Netlify], []),
+    single-line-entry([*Familiarizado con:*], [.NET, Python (FastAPI, Django), SQL Server, MySQL], [])
   )
 
   == Experiencia profesional
@@ -27,39 +24,16 @@
     (
       ..exp-7d,
       list-items: (
-        [Lideré la evolución de *7D-Compass*, una plataforma Angular/Node.js para conciliación de pagos, reduciendo el tiempo operativo en un *95%*.],
-        [Implementé un motor de auditoría centralizado para conciliar *\$5.5M USD* en transacciones.],
-        [Optimicé rendimiento frontend Angular (*3.2x* TTI) y fortalecí seguridad con *JWT/Bcrypt* bajo *OWASP*.],
+        [Lideré la evolución de *7D-Compass* (Angular/Node.js/PostgreSQL) automatizando la conciliación de pagos y reduciendo el tiempo operativo en un *95%*.],
+        [Optimicé el rendimiento del frontend en Angular (*3.2x* TTI) y fortalecí la seguridad del sistema mediante *JWT/Bcrypt* siguiendo estándares *OWASP*.],
+        [Implementé un motor de auditoría centralizado para conciliar *\$5.5M USD* en transacciones, detectando discrepancias financieras críticas mediante lógica de validación.],
       )
     ),
     (
       ..exp-pepsico,
       list-items: (
-        [Desarrollé *Master Template Rutas Power App*, una Web App Angular/MongoDB reemplazando flujos legacy en Excel.],
-        [Automaticé el procesamiento de *+100k registros*, reduciendo errores manuales a cero.],
-        [Diseñé la solución optimizando el tiempo de procesamiento en un 70%.],
-      )
-    ),
-    (
-      ..exp-coppel,
-      list-items: (
-        [Construí *Coppel Nexus*, un ecosistema full-stack (React/Node.js) en un sprint de 72 horas.],
-        [Seleccionados entre más de 1,400 participantes a nivel nacional para la fase presencial de Talent Land 2025.],
-        [Dirigí al equipo aplicando estrictamente metodologías *XP* y *Kanban*.],
-      )
-    ),
-    (
-      ..exp-azteca,
-      list-items: (
-        [Lideré el desarrollo de *Azkali*, un copiloto de IA construido en un sprint de *48 horas*.],
-        [Seleccionados entre 1,500 participantes de todo el país para la fase presencial de Talent Land 2026.],
-      )
-    ),
-    (
-      ..exp-flacks,
-      list-items: (
-        [Desplegué *Flack's Cut and Connect*, un ecosistema digital completo (Web y móvil) automatizando el 100% de las citas.],
-        [Construí una API REST con Java (Spring Boot) y PostgreSQL para centralizar inventario y ventas.],
+        [Desarrollé *Master Template Rutas Power App* (Angular/MongoDB), que reemplazó flujos en Excel y redujo el tiempo de procesamiento en un *70%*.],
+        [Automaticé el procesamiento de más de *100k registros*.],
       )
     )
   )
@@ -67,28 +41,17 @@
   == Proyectos destacados
   #r2c2-entry-list(
     (
-      ..proj-mtrpa([_Angular, TypeScript, MongoDB, Express_]),
+      ..proj-iapex([_Angular, Ionic, Spring Boot, Django_]),
       list-items: (
-        [Web App centralizada que reemplazó flujos legacy en Excel para operaciones logísticas de PepsiCo.],
-        [Automaticé el procesamiento de más de 100,000 registros, eliminando errores manuales.],
-        [Optimicé el tiempo de procesamiento en un 70% mediante automatización integral.],
+        [Desarrollé un portal en Angular para que el personal de salud registre pacientes no identificados con descripciones físicas y fotografías.],
       ),
     ),
     (
-      ..proj-iapex([_Angular, Ionic, Spring Boot, Django, PostgreSQL, IA_]),
+      ..proj-dabetai([_Angular, TailwindCSS, NestJS_]),
       list-items: (
-        [Ecosistema de IA híbrida para localización de pacientes extraviados en instituciones de salud.],
-        [Implementé un motor de fusión de información híbrida (Reconocimiento facial + Textual).],
-        [Arquitecté bajo estrictos protocolos de privacidad y seguridad de datos médicos.],
+        [Desarrollé un tablero en Angular para que el personal médico supervise los datos de pacientes obtenidos con wearables.],
       ),
     ),
-    (
-      ..proj-7d([_Angular, Node.js, PostgreSQL_]),
-      list-items: (
-        [Plataforma de conciliación de pagos y gestión operativa para construcción.],
-        [Reduje el tiempo operativo en un 95% mediante flujos automatizados y motor de auditoría.],
-      )
-    )
   )
 
   #education
