@@ -1,5 +1,10 @@
 export const cta = {
    en: {
+      home: {
+         title: "Let’s talk about your project",
+         description:
+            "Tell me what you want to solve, even if you don’t know what you need to build yet.",
+      },
       title: "Ready to Build Something Extraordinary?",
       description:
          "I'm currently available for full-time roles and challenging projects. Let's discuss how I can help your team scale.",
@@ -11,6 +16,11 @@ export const cta = {
       },
    },
    es: {
+      home: {
+         title: "Hablemos de tu proyecto",
+         description:
+            "Cuéntame qué quieres resolver, aunque todavía no sepas qué necesitas construir.",
+      },
       title: "¿Listo para construir algo extraordinario?",
       description:
          "Actualmente estoy disponible para roles de tiempo completo y proyectos desafiantes. Hablemos de cómo puedo ayudar a tu equipo a escalar.",

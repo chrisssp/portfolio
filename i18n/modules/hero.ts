@@ -1,18 +1,8 @@
 export const hero = {
    en: {
       role: "Software Engineer | Full-Stack & Mobile Developer",
-      roles: [
-         "Full-Stack & Mobile Engineer",
-         "Building AI-Powered Ecosystems",
-         "Solving Real Problems with Code",
-         "From Hackathons to Production",
-         "Engineering Scalable Backends",
-         "Mobile & Cross-Platform Architect",
-         "AI-Augmented Development",
-         "HealthTech & Fintech Builder",
-         "Turning Ideas into Impact",
-         "From Design to Deployment",
-      ],
+      headline: "Software Engineer",
+      intro: "I build web and mobile apps and automate repetitive tasks like reviewing payments and processing records.",
       stats: [
          {
             value: "$12M",
@@ -72,9 +62,10 @@ export const hero = {
       description:
          "Building efficient, scalable web and mobile ecosystems. Translates business requirements into maintainable architectures through automation and AI-augmented workflows.",
       actions: {
-         cv: "CV",
+         cv: "Download CV",
          cvLink:
             "/assets/docs/cvs/fullstack/FullStack_Developer_Christian_Serrano_CV.en.pdf",
+         contact: "Tell me about your project",
          email: "Email",
          emailMenu: {
             send: "Send Email",
@@ -85,23 +76,12 @@ export const hero = {
          },
          linkedin: "LinkedIn",
          github: "GitHub",
-         youtube: "YouTube",
       },
    },
    es: {
       role: "Ingeniero de software | Desarrollador full-stack y móvil",
-      roles: [
-         "Ingeniero full-stack y móvil",
-         "Creando ecosistemas con IA",
-         "Resolviendo problemas reales con código",
-         "De hackathons a producción",
-         "Ingeniería de backends escalables",
-         "Arquitecto móvil multiplataforma",
-         "Desarrollo aumentado por IA",
-         "Construyendo HealthTech y Fintech",
-         "Convirtiendo ideas en impacto",
-         "Del diseño al despliegue",
-      ],
+      headline: "Ingeniero de software",
+      intro: "Creo aplicaciones web y móviles y automatizo tareas repetitivas, como revisar pagos o procesar registros.",
       stats: [
          {
             value: "$12M",
@@ -161,9 +141,10 @@ export const hero = {
       description:
          "Construyendo ecosistemas web y móviles eficientes y escalables. Traduzco requerimientos de negocio en arquitecturas mantenibles mediante automatización y flujos aumentados por IA.",
       actions: {
-         cv: "CV",
+         cv: "Descargar CV",
          cvLink:
             "/assets/docs/cvs/fullstack/Desarrollador_FullStack_Christian_Serrano_CV.es.pdf",
+         contact: "Cuéntame tu proyecto",
          email: "Correo",
          emailMenu: {
             send: "Enviar correo",
@@ -174,7 +155,6 @@ export const hero = {
          },
          linkedin: "LinkedIn",
          github: "GitHub",
-         youtube: "YouTube",
       },
    },
 };

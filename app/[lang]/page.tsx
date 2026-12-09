@@ -96,7 +96,7 @@ export default async function Home({ params }: Props) {
             <Hero dict={dict} />
             <Experience dict={dict} />
             <Projects dict={dict} lang={locale} />
-            <CTA dict={dict} />
+            <CTA dict={dict} home />
             <AboutMe dict={dict} />
          </main>
 

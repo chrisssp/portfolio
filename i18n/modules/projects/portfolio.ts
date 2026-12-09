@@ -34,8 +34,10 @@ export const projectPortfolio = {
       subtitle: "AI-Powered Digital Portfolio",
       description:
          "Modern bilingual portfolio built with Next.js, featuring a dynamic project showcase and an AI assistant to answer questions about my experience.",
+      homeSummary:
+         "A traditional resume can't show how someone works or answer follow-up questions. This site brings my projects together in two languages and includes an assistant that answers questions about my experience.",
       fullDescription:
-         "A performant, bilingual portfolio built from scratch with Next.js App Router, featuring bilingual support, a project showcase with filtering, and an AI-powered assistant that answers questions about my work using RAG.",
+         "I needed one place to present my work in both Spanish and English and let visitors ask about it directly. The site now does that: it lists my projects and answers questions through an assistant. A performant, bilingual portfolio built from scratch with Next.js App Router, featuring bilingual support, a project showcase with filtering, and an AI-powered assistant that answers questions about my work using RAG.",
       challenge: {
          description:
             "Traditional portfolios are static — visitors browse and leave without engaging. I wanted a site that could answer questions dynamically.",
@@ -69,8 +71,10 @@ export const projectPortfolio = {
       subtitle: "Portafolio digital con IA",
       description:
          "Portafolio bilingüe moderno construido con Next.js, con una vitrina dinámica de proyectos y un asistente de IA que responde preguntas sobre mi experiencia.",
+      homeSummary:
+         "Un currículum tradicional no muestra cómo trabaja alguien ni responde dudas. Este sitio reúne mis proyectos en dos idiomas e incluye un asistente que responde preguntas sobre mi experiencia.",
       fullDescription:
-         "Un portafolio bilingüe y de alto rendimiento construido desde cero con Next.js App Router, con soporte bilingüe, una vitrina de proyectos con filtros, y un asistente con IA que responde preguntas sobre mi trabajo usando RAG.",
+         "Necesitaba un solo lugar para presentar mi trabajo en español e inglés y permitir que quien lo visitara preguntara directamente. El sitio hace eso hoy: reúne mis proyectos y responde preguntas mediante un asistente. Un portafolio bilingüe y de alto rendimiento construido desde cero con Next.js App Router, con soporte bilingüe, una vitrina de proyectos con filtros, y un asistente con IA que responde preguntas sobre mi trabajo usando RAG.",
       challenge: {
          description:
             "Los portafolios tradicionales son estáticos — los visitantes navegan y se van sin interactuar. Quería un sitio que respondiera preguntas dinámicamente.",

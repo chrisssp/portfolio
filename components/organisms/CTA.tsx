@@ -12,6 +12,7 @@ import { SmartEmailButton } from "../molecules/SmartEmailButton";
 
 interface CTAProps {
    dict: Dictionary;
+   home?: boolean;
    projectTitle?: string;
    projectCtaHighlight?: string;
    bg?: string;
@@ -19,20 +20,65 @@ interface CTAProps {
 
 export const CTA = ({
    dict,
+   home = false,
    projectTitle,
    projectCtaHighlight,
    bg,
 }: CTAProps) => {
    const [isMenuOpen, setIsMenuOpen] = useState(false);
 
-   const description = projectCtaHighlight
-      ? projectCtaHighlight
-      : projectTitle
-        ? dict.cta.projectDescription.replace("{project}", projectTitle)
-        : dict.cta.description;
+   const description = home
+      ? dict.cta.home.description
+      : projectCtaHighlight ||
+        (projectTitle
+           ? dict.cta.projectDescription.replace("{project}", projectTitle)
+           : dict.cta.description);
+
+   const emailAction = (
+      <SmartEmailButton
+         label={dict.hero.actions.email}
+         menuLabels={dict.hero.actions.emailMenu}
+         variant={home ? "primary" : "outline"}
+         align="right"
+         direction="down"
+         checkmarkClassName={home ? "text-primary-contrast" : "text-primary"}
+         className="w-auto lg:w-full"
+         buttonClassName="lg:w-full"
+         onOpenChange={setIsMenuOpen}
+      />
+   );
+
+   const linkedinAction = (
+      <a
+         href={PROFESSIONAL_LINKS.linkedin}
+         target="_blank"
+         rel="noopener noreferrer"
+         className={
+            home
+               ? "inline-flex w-auto lg:w-full items-center justify-center gap-2 px-5 xs:px-8 py-2 sm:py-3 rounded-xl sm:rounded-2xl border border-subtle bg-page/50 text-primary font-bold text-sm sm:text-base leading-none hover:bg-page/80 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
+               : "w-auto lg:w-full"
+         }
+      >
+         {home ? (
+            <>
+               <FaLinkedin aria-hidden="true" className="size-4 sm:size-5" />
+               {dict.hero.actions.linkedin}
+            </>
+         ) : (
+            <Button
+               variant="primary"
+               className="w-full px-5! xs:px-8! bg-[#0A66C2] hover:bg-[#084a8c] border-[#0A66C2] text-primary-contrast animate-glow motion-reduce:animate-none"
+               icon={<FaLinkedin className="size-5 text-primary-contrast" />}
+            >
+               {dict.cta.actions.talk}
+            </Button>
+         )}
+      </a>
+   );
 
    return (
       <SectionContainer
+         id={home ? "contact" : undefined}
          className={`${bg ?? "bg-page"} transition-all duration-300 ${isMenuOpen ? "z-100" : "z-10"}`}
          paddingY="py-12 xs:py-16 lg:py-30"
          innerClassName="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8 xs:gap-10 md:gap-24"
@@ -43,7 +89,9 @@ export const CTA = ({
             duration="duration-700"
             className="flex flex-col gap-4 max-w-4xl text-left"
          >
-            <Typography variant="section">{dict.cta.title}</Typography>
+            <Typography variant="section">
+               {home ? dict.cta.home.title : dict.cta.title}
+            </Typography>
             <Typography variant="body" className="opacity-90 text-pretty">
                {description}
             </Typography>
@@ -56,33 +104,17 @@ export const CTA = ({
             duration="duration-700"
             className="flex flex-wrap lg:flex-col items-center lg:items-stretch gap-3 xs:gap-4 w-full lg:w-fit lg:min-w-55"
          >
-            {/* Primary button: LinkedIn */}
-            <a
-               href={PROFESSIONAL_LINKS.linkedin}
-               target="_blank"
-               rel="noopener noreferrer"
-               className="w-auto lg:w-full"
-            >
-               <Button
-                  variant="primary"
-                  className="w-full px-5! xs:px-8! bg-[#0A66C2] hover:bg-[#084a8c] border-[#0A66C2] text-primary-contrast animate-glow motion-reduce:animate-none"
-                  icon={<FaLinkedin className="size-5 text-primary-contrast" />}
-               >
-                  {dict.cta.actions.talk}
-               </Button>
-            </a>
-
-            <SmartEmailButton
-               label={dict.hero.actions.email}
-               menuLabels={dict.hero.actions.emailMenu}
-               variant="outline"
-               align="right"
-               direction="down"
-               checkmarkClassName="text-primary"
-               className="w-auto lg:w-full"
-               buttonClassName="lg:w-full"
-               onOpenChange={setIsMenuOpen}
-            />
+            {home ? (
+               <>
+                  {emailAction}
+                  {linkedinAction}
+               </>
+            ) : (
+               <>
+                  {linkedinAction}
+                  {emailAction}
+               </>
+            )}
          </AnimatedSection>
       </SectionContainer>
    );

@@ -9,8 +9,6 @@ export const nav = {
       themeLight: "Light",
       themeDark: "Dark",
       themeSystem: "System",
-      githubStars: "stars",
-      githubRepos: "repos",
    },
    es: {
       experience: "Experiencia",
@@ -22,7 +20,5 @@ export const nav = {
       themeLight: "Claro",
       themeDark: "Oscuro",
       themeSystem: "Sistema",
-      githubStars: "estrellas",
-      githubRepos: "repos",
    },
 };

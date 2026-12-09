@@ -61,6 +61,7 @@ export interface ProjectItem {
    title: string;
    subtitle?: string;
    description: string;
+   homeSummary?: string;
    fullDescription?: string;
    imagePath: string;
    heroImagePath?: string;
@@ -209,14 +210,13 @@ export interface Dictionary {
       themeLight: string;
       themeDark: string;
       themeSystem: string;
-      githubStars: string;
-      githubRepos: string;
       blog: string;
    };
 
    hero: {
       role: string;
-      roles: string[];
+      headline: string;
+      intro: string;
       stats: {
          value: string;
          label: string;
@@ -226,6 +226,7 @@ export interface Dictionary {
       actions: {
          cv: string;
          cvLink: string;
+         contact: string;
          email: string;
          emailMenu: {
             send: string;
@@ -236,7 +237,6 @@ export interface Dictionary {
          };
          linkedin: string;
          github: string;
-         youtube: string;
       };
    };
 
@@ -297,6 +297,10 @@ export interface Dictionary {
    };
 
    cta: {
+      home: {
+         title: string;
+         description: string;
+      };
       title: string;
       description: string;
       projectDescription: string;

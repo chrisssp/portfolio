@@ -5,7 +5,7 @@ import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useTheme } from "next-themes";
 import { type CSSProperties, useEffect, useRef, useState } from "react";
-import { FaGithub, FaLinkedin, FaYoutube } from "react-icons/fa";
+import { FaGithub, FaLinkedin } from "react-icons/fa";
 import {
    MdArrowBack,
    MdBrightnessAuto,
@@ -22,7 +22,6 @@ import { PROFESSIONAL_LINKS } from "@/config/links";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/types";
 import { Button } from "../atoms/Button";
-import { GitHubStats } from "../atoms/GitHubStats";
 import { Typography } from "../atoms/Typography";
 
 type HeaderProps = {
@@ -242,13 +241,6 @@ export const Header = ({
                </div>
 
                <div className="flex items-center gap-2">
-                  <div className="hidden md:flex items-center text-body/60">
-                     <GitHubStats
-                        githubStars={dict.nav.githubStars}
-                        githubRepos={dict.nav.githubRepos}
-                     />
-                  </div>
-
                   <div className="bg-page border border-subtle flex items-center rounded-xl sm:rounded-2xl p-1 shadow-sm">
                      <button
                         type="button"
@@ -402,12 +394,6 @@ export const Header = ({
                            <MdDarkMode className="size-4 sm:size-5 opacity-50" />
                         )}
                      </button>
-                     <div className="flex items-center justify-between px-3 sm:px-4 py-2">
-                        <GitHubStats
-                           githubStars={dict.nav.githubStars}
-                           githubRepos={dict.nav.githubRepos}
-                        />
-                     </div>
                   </div>
 
                   <div className="mt-auto py-6 sm:py-8 flex flex-col gap-4 sm:gap-6 items-center border-t border-subtle bg-page">
@@ -462,29 +448,13 @@ export const Header = ({
                            <FaLinkedin className="size-5 sm:size-6 text-body hover:text-primary transition-all duration-300 hover:scale-110 active:scale-90" />
                         </a>
                         <a
-                           href={PROFESSIONAL_LINKS.youtube}
-                           target="_blank"
-                           rel="noopener noreferrer"
-                           title="YouTube"
-                           aria-label="YouTube"
-                           className="animate-bob motion-reduce:animate-none"
-                           style={
-                              {
-                                 "--i": 3,
-                                 animationDelay: "calc(var(--i) * 0.06s)",
-                              } as CSSProperties
-                           }
-                        >
-                           <FaYoutube className="size-5 sm:size-6 text-body hover:text-primary transition-all duration-300 hover:scale-110 active:scale-90" />
-                        </a>
-                        <a
                            href={`mailto:${PROFESSIONAL_LINKS.email}`}
                            title={dict.hero.actions.email}
                            aria-label={dict.hero.actions.email}
                            className="animate-bob motion-reduce:animate-none"
                            style={
                               {
-                                 "--i": 4,
+                                 "--i": 3,
                                  animationDelay: "calc(var(--i) * 0.06s)",
                               } as CSSProperties
                            }

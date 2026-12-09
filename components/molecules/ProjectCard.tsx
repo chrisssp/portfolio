@@ -91,7 +91,7 @@ export const ProjectCard = ({
    return (
       <FeatureCard
          title={project.title}
-         description={project.description}
+         description={project.homeSummary ?? project.description}
          imagePath={project.imagePath}
          galleryImages={project.galleryImages}
          techStack={project.techStack}

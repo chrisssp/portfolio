@@ -75,8 +75,10 @@ export const projectCoppelNexus = {
       subtitle: "Referral Ecosystem for Field Acquisition Teams",
       description:
          "Referral ecosystem for Coppel that makes field onboarding of micro-businesses faster and easier.",
+      homeSummary:
+         "Field teams referring small businesses to Coppel kept that work in separate lists and messages. I helped build a connected set of tools where collaborators register each business from their phone and the office follows progress as it happens.",
       fullDescription:
-         "It turns referrals into a single, trackable flow that keeps collaborators and internal teams aligned. The result is a faster, clearer path for micro-businesses to join Coppel Emprende and for teams to follow progress without losing momentum.",
+         "The referral process needed field collaborators and office teams to work from the same information. Referrals, course progress and daily routes now update in one shared flow. The result is a faster, clearer path for micro-businesses to join Coppel Emprende and for teams to follow progress without losing momentum.",
       challenge: {
          description:
             "Onboarding micro-businesses across multiple locations required manual tracking, inconsistent follow-up, and lacked visibility on collaborator performance.",
@@ -111,8 +113,10 @@ export const projectCoppelNexus = {
       subtitle: "Ecosistema de referidos para equipos en campo",
       description:
          "Ecosistema de referidos para Coppel que facilita y acelera el registro de microempresas en campo.",
+      homeSummary:
+         "Los equipos en campo que referían microempresas a Coppel llevaban ese trabajo en listas y mensajes separados. Ayudé a construir un conjunto de herramientas conectadas donde cada colaborador registra el negocio desde su teléfono y la oficina sigue el avance al momento.",
       fullDescription:
-         "Convierte los referidos en un flujo único y trazable que alinea a colaboradores y equipos internos. El resultado es un camino más rápido y claro para que las microempresas se sumen a Coppel Emprende y se pueda dar seguimiento sin fricción.",
+         "El proceso de referidos necesitaba que colaboradores en campo y equipos de oficina trabajaran con la misma información. Hoy los referidos, el avance de cursos y las rutas del día se actualizan en un flujo compartido. El resultado es un camino más rápido y claro para que las microempresas se sumen a Coppel Emprende y se pueda dar seguimiento sin fricción.",
       challenge: {
          description:
             "El alta de microempresas era manual y fragmentado, con poca visibilidad sobre el progreso de cursos y el trabajo de los colaboradores.",

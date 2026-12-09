@@ -37,8 +37,10 @@ export const projectMtrpa = {
       subtitle: "Logistics Operations Centralization Platform",
       description:
          "Centralized operations hub for PepsiCo's supply chain, replacing fragmented Excel workflows and manual follow-ups.",
+      homeSummary:
+         "Logistics teams at PepsiCo tracked routes and approvals in spreadsheets shared across many people. I helped build one common place to manage routes, approvals and reports, so work moves with fewer delays and less duplicated effort.",
       fullDescription:
-         "Routes, approvals, and reporting live in one role-based flow with clearer oversight. It replaces scattered documents with a shared operational view, making handoffs smoother and decisions faster across the supply chain area.",
+         "The logistics area was coordinating routes and approvals through separate files and messages. Today that work happens in one shared system, where each person sees what their role allows. It replaces scattered documents with a shared operational view, making handoffs smoother and decisions faster across the supply chain area.",
       ctaHighlight:
          "MTRPA replaced fragmented Excel workflows across PepsiCo's supply chain with a centralized, role-based platform. Let's talk about how I can digitize your operations.",
       challenge: {
@@ -67,8 +69,10 @@ export const projectMtrpa = {
       subtitle: "Plataforma de centralización operativa en logística",
       description:
          "Hub operativo para la cadena de suministro de PepsiCo, sustituyendo flujos dispersos en Excel y seguimientos manuales.",
+      homeSummary:
+         "Los equipos de logística de PepsiCo seguían rutas y aprobaciones en hojas de cálculo repartidas entre varias personas. Ayudé a construir un espacio común para gestionar rutas, aprobaciones y reportes, con menos retrasos y trabajo duplicado.",
       fullDescription:
-         "Rutas, aprobaciones y reportes viven en un flujo por roles con mayor control. Sustituye documentos dispersos por una visión operativa compartida, agilizando traspasos y decisiones en la cadena de suministro.",
+         "El área de logística coordinaba rutas y aprobaciones con archivos y mensajes separados. Hoy ese trabajo ocurre en un solo sistema compartido, donde cada persona ve lo que su rol permite. Sustituye documentos dispersos por una visión operativa compartida, agilizando traspasos y decisiones en la cadena de suministro.",
       challenge: {
          description:
             "La logística se gestionaba en archivos Excel desconectados, con alta fricción y errores humanos frecuentes.",

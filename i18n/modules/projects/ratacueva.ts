@@ -35,8 +35,10 @@ export const projectRataCueva = {
       subtitle: "Gaming E-Commerce Platform",
       description:
          "Full-stack e-commerce platform for gaming accessories, with real-time inventory and a RESTful API backend.",
+      homeSummary:
+         "A gaming store needed to sell online, keep stock accurate and accept payments without managing everything by hand. The store now runs as a working shop: catalog, cart, orders and payments in one place.",
       fullDescription:
-         "A complete e-commerce solution for gaming accessories built with Next.js 15 App Router and a separate Express API with MongoDB, featuring MercadoPago payment processing and a responsive product catalog.",
+         "The shop needed an online store that could sell products, track stock and take payments without manual follow-up. That flow is now in place, from product listing to completed order. A complete e-commerce solution for gaming accessories built with Next.js 15 App Router and a separate Express API with MongoDB, featuring MercadoPago payment processing and a responsive product catalog.",
       challenge: {
          description:
             "Building a production-grade e-commerce platform with real-time inventory and secure payment processing.",
@@ -65,8 +67,10 @@ export const projectRataCueva = {
       subtitle: "Plataforma de e-commerce gaming",
       description:
          "Plataforma de e-commerce para accesorios gaming, con inventario en tiempo real y una API RESTful.",
+      homeSummary:
+         "Una tienda de accesorios gaming necesitaba vender en línea, mantener el inventario al día y cobrar sin hacerlo todo a mano. La tienda funciona hoy como una operación completa: catálogo, carrito, pedidos y pagos en un solo lugar.",
       fullDescription:
-         "Una solución completa de e-commerce para accesorios gaming construida con Next.js 15 App Router y un backend Express con MongoDB separado, con procesamiento de pagos con MercadoPago y un catálogo responsivo.",
+         "La tienda necesitaba una página de venta en línea capaz de vender productos, controlar existencias y cobrar sin seguimiento manual. Hoy ese recorrido existe, desde la publicación del producto hasta el pedido completado. Una solución completa de e-commerce para accesorios gaming construida con Next.js 15 App Router y un backend Express con MongoDB separado, con procesamiento de pagos con MercadoPago y un catálogo responsivo.",
       challenge: {
          description:
             "Construir un e-commerce de nivel productivo con inventario en tiempo real y procesamiento de pagos seguro.",

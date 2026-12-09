@@ -89,8 +89,10 @@ export const projectFlacks = {
       subtitle: "Multiplatform Booking and Commerce Ecosystem",
       description:
          "A complete booking-and-sales ecosystem for a barber shop, designed to reduce friction for clients and keep operations tidy.",
+      homeSummary:
+         "A barber shop was booking appointments and selling products through separate channels, which led to double bookings and missed sales. I helped build one system for appointments, catalog and sales across web and mobile.",
       fullDescription:
-         "It brings together reservations, catalog, and sales into a single, consistent flow for staff and clients. The experience keeps the shop organized, reduces missed appointments, and makes the day-to-day operation feel lighter without losing the personal touch.",
+         "The shop needed appointments, products and sales to stop living in different places. Clients now book and buy from the same system the staff uses, so the schedule and the catalog stay in sync. The experience keeps the shop organized, reduces missed appointments, and makes the day-to-day operation feel lighter without losing the personal touch.",
       challenge: {
          description:
             "Manual scheduling, scattered customer data, and disconnected sales channels caused double bookings, lost revenue, and low visibility into customer behavior.",
@@ -133,8 +135,10 @@ export const projectFlacks = {
       subtitle: "Ecosistema multiplataforma de reservas y comercio",
       description:
          "Ecosistema integral para una barbería, pensado para reducir fricción en reservas y mantener la operación ordenada.",
+      homeSummary:
+         "Una barbería agendaba citas y vendía productos por canales separados, lo que provocaba citas duplicadas y ventas perdidas. Ayudé a construir un solo sistema para citas, catálogo y ventas en web y móvil.",
       fullDescription:
-         "Reúne citas, catálogo y ventas en un solo flujo coherente para clientes y equipo de trabajo. La experiencia mantiene la barbería ordenada, reduce ausencias y hace más ligera la operación sin perder el trato cercano.",
+         "La barbería necesitaba que citas, productos y ventas dejaran de vivir en lugares distintos. Hoy los clientes reservan y compran en el mismo sistema que usa el equipo, así la agenda y el catálogo se mantienen sincronizados. La experiencia mantiene la barbería ordenada, reduce ausencias y hace más ligera la operación sin perder el trato cercano.",
       challenge: {
          description:
             "La gestión manual de citas y ventas generaba duplicidad, baja trazabilidad y poca visibilidad sobre el comportamiento del cliente.",

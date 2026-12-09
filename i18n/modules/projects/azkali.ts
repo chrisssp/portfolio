@@ -69,8 +69,10 @@ export const projectAzkali = {
       subtitle: "Behavioral AI Financial Copilot for Gen Z",
       description:
          "Behavioral financial copilot that generates cognitive friction on impulsive purchases by showing costs in work hours, redirecting capital to savings.",
+      homeSummary:
+         "To help young people think twice about impulse purchases, I led the team that built Azkali in 48 hours at Talent Land 2026. The prototype shows how many hours of work a purchase costs before someone decides to buy.",
       fullDescription:
-         "Azkali is a cross-platform ecosystem built in a 48h sprint during Talent Land 2026. It analyzes spending habits in real time and helps informal users build saving behavior by translating monetary costs into work-hour opportunity costs.",
+         "Young people often spend on impulse and only notice the cost later. In a 48-hour hackathon, my team built a working prototype that shows each purchase as hours of work before the user confirms it. Azkali is a cross-platform ecosystem built in a 48h sprint during Talent Land 2026. It analyzes spending habits in real time and helps informal users build saving behavior by translating monetary costs into work-hour opportunity costs.",
       challenge: {
          description:
             "Gen Z faces high levels of impulsive spending and low financial literacy. Traditional banking apps feel rigid and fail to engage younger informal workers who lack saving habits.",
@@ -105,8 +107,10 @@ export const projectAzkali = {
       subtitle: "Copiloto financiero con IA conductual para la Gen Z",
       description:
          "Copiloto financiero conductual que genera fricción cognitiva en compras impulsivas al mostrar costos en horas de trabajo, redirigiendo capital al ahorro.",
+      homeSummary:
+         "Para ayudar a jóvenes a pensarlo dos veces antes de comprar por impulso, lideré al equipo que creó Azkali en 48 horas en Talent Land 2026. El prototipo muestra el precio en horas de trabajo para que cada persona pueda decidir si vale la pena comprar.",
       fullDescription:
-         "Azkali es un ecosistema multiplataforma construido en un sprint de 48h durante Talent Land 2026. Analiza hábitos de gasto en tiempo real y ayuda a crear hábitos de ahorro al traducir costos monetarios en horas de trabajo.",
+         "Muchos jóvenes gastan por impulso y solo notan el costo después. En un hackatón de 48 horas, mi equipo construyó un prototipo funcional que muestra cada compra como horas de trabajo antes de confirmarla. Azkali es un ecosistema multiplataforma construido en un sprint de 48h durante Talent Land 2026. Analiza hábitos de gasto en tiempo real y ayuda a crear hábitos de ahorro al traducir costos monetarios en horas de trabajo.",
       challenge: {
          description:
             "La Gen Z enfrenta altos niveles de gasto impulsivo y baja educación financiera. Las apps bancarias tradicionales se sienten rígidas y no logran atraer a trabajadores informales jóvenes sin hábitos de ahorro.",

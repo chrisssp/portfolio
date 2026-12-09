@@ -128,8 +128,10 @@ export const projectDabetai = {
          "Wearables-Driven Preventive Ecosystem for Diabetes Complications",
       description:
          "Preventive ecosystem connecting wearables with medical dashboards, enabling real-time risk prediction and improving response efficiency by ~40%.",
+      homeSummary:
+         "Complications from diabetes can develop without obvious warning signs. I helped build a research project that connects data from wearable devices to a medical dashboard so patients and doctors can receive early risk alerts.",
       fullDescription:
-         "A comprehensive health platform moving beyond simple monitoring to active prevention. dabetai predicts critical complications like Retinopathy and Nephropathy before they become irreversible.",
+         "Diabetes complications often progress without obvious signs, and doctors rarely see data between appointments. The platform now connects wearable readings to a medical dashboard so both patient and doctor get early warnings. A comprehensive health platform moving beyond simple monitoring to active prevention. dabetai predicts critical complications like Retinopathy and Nephropathy before they become irreversible.",
       challenge: {
          description:
             "Diabetes management is often reactive. Patients lack visibility into the silent progression of dangerous complications, while doctors suffer from a lack of continuous, real-time data.",
@@ -184,8 +186,10 @@ export const projectDabetai = {
          "Ecosistema preventivo impulsado por wearables para complicaciones de la diabetes",
       description:
          "Ecosistema preventivo de complicaciones de la diabetes que conecta wearables con tableros médicos, permitiendo la predicción de riesgos y mejorando la eficiencia en ~40%.",
+      homeSummary:
+         "Las complicaciones de la diabetes pueden avanzar sin señales evidentes. Ayudé a desarrollar un proyecto de investigación que reúne datos de sensores portátiles en un panel médico para alertar a pacientes y médicos sobre posibles complicaciones.",
       fullDescription:
-         "Una plataforma de salud integral que va más allá del simple monitoreo hacia la prevención activa. dabetai predice complicaciones críticas como retinopatía y nefropatía antes de que sean irreversibles.",
+         "Las complicaciones de la diabetes suelen avanzar sin señales evidentes, y los médicos rara vez ven datos entre consultas. La plataforma ahora conecta las lecturas de dispositivos portátiles con un panel médico para que paciente y médico reciban avisos tempranos. Una plataforma de salud integral que va más allá del simple monitoreo hacia la prevención activa. dabetai predice complicaciones críticas como retinopatía y nefropatía antes de que sean irreversibles.",
       challenge: {
          description:
             "La gestión de la diabetes suele ser reactiva. Los pacientes carecen de visibilidad sobre la progresión silenciosa de complicaciones, mientras que los médicos sufren por la falta de datos continuos en tiempo real.",
