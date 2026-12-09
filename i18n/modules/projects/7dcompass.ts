@@ -55,7 +55,7 @@ export const project7dCompass = {
       homeSummary:
          "Seven D Construction spent weeks checking payments by hand each month. I helped automate those checks, cutting the time from weeks to hours.",
       fullDescription:
-         "Seven D Construction spent weeks checking payments by hand each month. Automating those checks with 7D-Compass cut the monthly review from weeks to hours. 7D-Compass is a high-performance auditing ecosystem designed for Seven D Construction (Chicago). It automates 95% of financial reconciliation by centralizing bank records and operational data into a single audit workflow.",
+         "Seven D Construction reviewed payments by hand every month, a task that took weeks.\n\nI automated those checks: today the monthly review takes hours.\n\n7D-Compass centralizes bank and operational data and automates 95% of the reconciliation.",
       challenge: {
          description:
             "Manual reconciliation of millions in construction transactions was error-prone and took hundreds of work hours monthly. Discrepancies often went undetected for billing cycles.",
@@ -96,7 +96,7 @@ export const project7dCompass = {
       homeSummary:
          "Seven D Construction dedicaba semanas cada mes a revisar pagos a mano. Ayudé a automatizar esa revisión, que pasó de tomar semanas a solo horas.",
       fullDescription:
-         "Seven D Construction dedicaba semanas cada mes a revisar pagos a mano. Al automatizar esas comprobaciones con 7D-Compass, la revisión mensual pasó de tomar semanas a solo horas. 7D-Compass es un ecosistema de auditoría de alto rendimiento diseñado para Seven D Construction (Chicago). Automatiza el 95% de la conciliación financiera al centralizar registros bancarios y datos operativos en un solo flujo de auditoría.",
+         "La constructora revisaba pagos a mano cada mes, una tarea que tomaba semanas.\n\nAutomaticé esas comprobaciones: hoy la revisión mensual pasa de semanas a horas.\n\n7D-Compass centraliza datos bancarios y operativos y automatiza el 95% de la conciliación.",
       challenge: {
          description:
             "La conciliación manual de millones en transacciones de construcción era propensa a errores y consumía cientos de horas mensuales. Las discrepancias a menudo no se detectaban durante ciclos de facturación completos.",

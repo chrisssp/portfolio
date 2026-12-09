@@ -92,7 +92,7 @@ export const projectFlacks = {
       homeSummary:
          "A barber shop was booking appointments and selling products through separate channels, which led to double bookings and missed sales. I helped build one system for appointments, catalog and sales across web and mobile.",
       fullDescription:
-         "The shop needed appointments, products and sales to stop living in different places. Clients now book and buy from the same system the staff uses, so the schedule and the catalog stay in sync. The experience keeps the shop organized, reduces missed appointments, and makes the day-to-day operation feel lighter without losing the personal touch.",
+         "The barber shop booked appointments and sold products through separate channels, causing double bookings and missed sales.\n\nClients now book and buy in the same system the staff uses, so schedule and catalog stay in sync.\n\nOne flow for appointments, catalog and sales.",
       challenge: {
          description:
             "Manual scheduling, scattered customer data, and disconnected sales channels caused double bookings, lost revenue, and low visibility into customer behavior.",
@@ -138,7 +138,7 @@ export const projectFlacks = {
       homeSummary:
          "Una barbería agendaba citas y vendía productos por canales separados, lo que provocaba citas duplicadas y ventas perdidas. Ayudé a construir un solo sistema para citas, catálogo y ventas en web y móvil.",
       fullDescription:
-         "La barbería necesitaba que citas, productos y ventas dejaran de vivir en lugares distintos. Hoy los clientes reservan y compran en el mismo sistema que usa el equipo, así la agenda y el catálogo se mantienen sincronizados. La experiencia mantiene la barbería ordenada, reduce ausencias y hace más ligera la operación sin perder el trato cercano.",
+         "La barbería agendaba citas y vendía productos por canales separados, lo que causaba citas duplicadas y ventas perdidas.\n\nHoy los clientes reservan y compran en el mismo sistema que usa el equipo, con agenda y catálogo sincronizados.\n\nUn solo flujo para citas, catálogo y ventas.",
       challenge: {
          description:
             "La gestión manual de citas y ventas generaba duplicidad, baja trazabilidad y poca visibilidad sobre el comportamiento del cliente.",

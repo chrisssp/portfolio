@@ -38,7 +38,7 @@ export const projectRataCueva = {
       homeSummary:
          "A gaming store needed to sell online, keep stock accurate and accept payments without managing everything by hand. The store now runs as a working shop: catalog, cart, orders and payments in one place.",
       fullDescription:
-         "The shop needed an online store that could sell products, track stock and take payments without manual follow-up. That flow is now in place, from product listing to completed order. A complete e-commerce solution for gaming accessories built with Next.js 15 App Router and a separate Express API with MongoDB, featuring MercadoPago payment processing and a responsive product catalog.",
+         "The shop needed to sell online, track stock and take payments without manual follow-up.\n\nToday the whole path works, from product listing to completed order.\n\nNext.js 15 App Router with a separate Express API on MongoDB and MercadoPago payments.",
       challenge: {
          description:
             "Building a production-grade e-commerce platform with real-time inventory and secure payment processing.",
@@ -70,7 +70,7 @@ export const projectRataCueva = {
       homeSummary:
          "Una tienda de accesorios gaming necesitaba vender en línea, mantener el inventario al día y cobrar sin hacerlo todo a mano. La tienda funciona hoy como una operación completa: catálogo, carrito, pedidos y pagos en un solo lugar.",
       fullDescription:
-         "La tienda necesitaba una página de venta en línea capaz de vender productos, controlar existencias y cobrar sin seguimiento manual. Hoy ese recorrido existe, desde la publicación del producto hasta el pedido completado. Una solución completa de e-commerce para accesorios gaming construida con Next.js 15 App Router y un backend Express con MongoDB separado, con procesamiento de pagos con MercadoPago y un catálogo responsivo.",
+         "La tienda necesitaba vender en línea, controlar existencias y cobrar sin seguimiento manual.\n\nHoy el recorrido completo funciona, desde publicar el producto hasta el pedido terminado.\n\nNext.js 15 App Router con API Express sobre MongoDB y pagos con MercadoPago.",
       challenge: {
          description:
             "Construir un e-commerce de nivel productivo con inventario en tiempo real y procesamiento de pagos seguro.",

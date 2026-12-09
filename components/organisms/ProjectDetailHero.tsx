@@ -68,12 +68,17 @@ export const ProjectDetailHero = ({ project }: ProjectDetailHeroProps) => {
                   </Typography>
                )}
             </div>
-            <Typography
-               variant="body"
-               className="opacity-90 max-w-150 text-pretty"
-            >
-               {project.fullDescription}
-            </Typography>
+            <div className="flex flex-col gap-3">
+               {project.fullDescription?.split(/\n{2,}/).map((paragraph) => (
+                  <Typography
+                     key={paragraph}
+                     variant="body"
+                     className="opacity-90 max-w-150 text-pretty"
+                  >
+                     {paragraph}
+                  </Typography>
+               ))}
+            </div>
          </AnimatedSection>
 
          {/* Visual (video or image) — fades in from the left with a slight delay */}

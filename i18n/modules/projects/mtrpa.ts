@@ -40,7 +40,7 @@ export const projectMtrpa = {
       homeSummary:
          "Logistics teams at PepsiCo tracked routes and approvals in spreadsheets shared across many people. I helped build one common place to manage routes, approvals and reports, so work moves with fewer delays and less duplicated effort.",
       fullDescription:
-         "The logistics area was coordinating routes and approvals through separate files and messages. Today that work happens in one shared system, where each person sees what their role allows. It replaces scattered documents with a shared operational view, making handoffs smoother and decisions faster across the supply chain area.",
+         "Logistics teams coordinated routes and approvals through scattered files and messages.\n\nToday that work happens in one shared system, where each person sees what their role allows.\n\nOne operational view replaces the scattered documents, speeding up handoffs and decisions.",
       ctaHighlight:
          "MTRPA replaced fragmented Excel workflows across PepsiCo's supply chain with a centralized, role-based platform. Let's talk about how I can digitize your operations.",
       challenge: {
@@ -72,7 +72,7 @@ export const projectMtrpa = {
       homeSummary:
          "Los equipos de logística de PepsiCo seguían rutas y aprobaciones en hojas de cálculo repartidas entre varias personas. Ayudé a construir un espacio común para gestionar rutas, aprobaciones y reportes, con menos retrasos y trabajo duplicado.",
       fullDescription:
-         "El área de logística coordinaba rutas y aprobaciones con archivos y mensajes separados. Hoy ese trabajo ocurre en un solo sistema compartido, donde cada persona ve lo que su rol permite. Sustituye documentos dispersos por una visión operativa compartida, agilizando traspasos y decisiones en la cadena de suministro.",
+         "El área de logística coordinaba rutas y aprobaciones con archivos y mensajes separados.\n\nHoy ese trabajo ocurre en un solo sistema compartido, donde cada persona ve lo que su rol permite.\n\nUna sola visión operativa sustituye documentos dispersos y agiliza traspasos y decisiones.",
       challenge: {
          description:
             "La logística se gestionaba en archivos Excel desconectados, con alta fricción y errores humanos frecuentes.",

@@ -131,7 +131,7 @@ export const projectDabetai = {
       homeSummary:
          "Complications from diabetes can develop without obvious warning signs. I helped build a research project that connects data from wearable devices to a medical dashboard so patients and doctors can receive early risk alerts.",
       fullDescription:
-         "Diabetes complications often progress without obvious signs, and doctors rarely see data between appointments. The platform now connects wearable readings to a medical dashboard so both patient and doctor get early warnings. A comprehensive health platform moving beyond simple monitoring to active prevention. dabetai predicts critical complications like Retinopathy and Nephropathy before they become irreversible.",
+         "Diabetes complications can progress without obvious signs, and doctors rarely see data between appointments.\n\nThe platform connects wearable readings to a medical dashboard so patient and doctor get early warnings.\n\nIt flags risks like retinopathy and nephropathy before they become irreversible.",
       challenge: {
          description:
             "Diabetes management is often reactive. Patients lack visibility into the silent progression of dangerous complications, while doctors suffer from a lack of continuous, real-time data.",
@@ -189,7 +189,7 @@ export const projectDabetai = {
       homeSummary:
          "Las complicaciones de la diabetes pueden avanzar sin señales evidentes. Ayudé a desarrollar un proyecto de investigación que reúne datos de sensores portátiles en un panel médico para alertar a pacientes y médicos sobre posibles complicaciones.",
       fullDescription:
-         "Las complicaciones de la diabetes suelen avanzar sin señales evidentes, y los médicos rara vez ven datos entre consultas. La plataforma ahora conecta las lecturas de dispositivos portátiles con un panel médico para que paciente y médico reciban avisos tempranos. Una plataforma de salud integral que va más allá del simple monitoreo hacia la prevención activa. dabetai predice complicaciones críticas como retinopatía y nefropatía antes de que sean irreversibles.",
+         "Las complicaciones de la diabetes avanzan sin señales evidentes, y el médico rara vez ve datos entre consultas.\n\nLa plataforma conecta lecturas de dispositivos portátiles con un panel médico que avisa a tiempo a paciente y médico.\n\nDetecta riesgos como retinopatía y nefropatía antes de que sean irreversibles.",
       challenge: {
          description:
             "La gestión de la diabetes suele ser reactiva. Los pacientes carecen de visibilidad sobre la progresión silenciosa de complicaciones, mientras que los médicos sufren por la falta de datos continuos en tiempo real.",

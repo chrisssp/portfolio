@@ -123,7 +123,7 @@ export const projectIapex = {
       homeSummary:
          "When a patient arrives without identification, their family may not know where to look. I helped develop a research system that compares photos and descriptions to show families possible matches without revealing a patient's identity before verification.",
       fullDescription:
-         "Families searching for a missing patient had no clear way to compare what they knew with hospital records, and hospitals had no shared channel to help them. The system lets families send a description and see possible matches, while medical staff keep control of identity verification. A centralized platform bridging the gap between unidentified hospital patients and searching families using a hybrid fusion of facial and textual signals to maximize identification accuracy under strict privacy protocols.",
+         "Families searching for a missing patient had no way to compare what they knew with hospital records.\n\nThe platform lets them send a description and see possible matches, while medical staff verify identity.\n\nIt combines facial and textual signals to improve match accuracy under strict privacy rules.",
       challenge: {
          description:
             "Hospitals rely on isolated, manual protocols to register 'John Does,' creating a critical data disconnect with families who search blindly in morgues and ERs.",
@@ -172,7 +172,7 @@ export const projectIapex = {
       homeSummary:
          "Cuando alguien ingresa a urgencias sin identificación, su familia puede no saber en qué hospital buscar. Ayudé a desarrollar un sistema de investigación que compara fotos y descripciones para mostrar posibles coincidencias sin revelar la identidad del paciente antes de verificarla.",
       fullDescription:
-         "Las familias que buscaban a un paciente desaparecido no tenían una forma clara de comparar lo que sabían con los registros hospitalarios, y los hospitales no contaban con un canal común para ayudarlas. El sistema permite enviar una descripción y ver posibles coincidencias, mientras el personal médico conserva el control de la verificación de identidad. Una plataforma centralizada que cierra la brecha entre los pacientes hospitalizados no identificados y las familias buscadoras utilizando una fusión híbrida de señales faciales y textuales para maximizar la precisión bajo estrictos protocolos de privacidad.",
+         "Las familias que buscaban a un paciente desaparecido no podían comparar lo que sabían con los registros hospitalarios.\n\nLa plataforma les permite enviar una descripción y ver posibles coincidencias, con verificación a cargo del personal médico.\n\nCombina señales faciales y textuales para mejorar la precisión bajo reglas estrictas de privacidad.",
       challenge: {
          description:
             "Los hospitales dependen de protocolos manuales y aislados para registrar a personas desconocidas, creando una desconexión de datos crítica con las familias que buscan a ciegas en morgues y salas de emergencia.",
