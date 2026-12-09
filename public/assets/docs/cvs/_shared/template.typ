@@ -7,9 +7,9 @@
 #let cv-start(title, lang, body) = {
   let author-name = if lang == "es" { "Jorge Christian Serrano Puertos" } else { "Christian Serrano" }
   let location = if lang == "es" {
-    "Córdoba, Veracruz, México · Remote-first · Disponible para cambio de residencia"
+    "Córdoba, Veracruz, México · Disponible para cambio de residencia"
   } else {
-    "Córdoba, Veracruz, Mexico · Remote-first · Open to relocation"
+    "Córdoba, Veracruz, Mexico · Open to relocation"
   }
 
   show: resume.with(

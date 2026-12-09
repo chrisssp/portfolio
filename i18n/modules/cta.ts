@@ -3,7 +3,7 @@ export const cta = {
       home: {
          title: "Let’s talk about your project",
          description:
-            "Tell me what you want to solve, even if you don’t know what you need to build yet.",
+            "Tell me what you want to solve, even if you don’t know what you need to build yet. I’ve worked with large companies and local businesses: size changes the scope, not the attention to detail.",
       },
       title: "Ready to Build Something Extraordinary?",
       description:
@@ -19,7 +19,7 @@ export const cta = {
       home: {
          title: "Hablemos de tu proyecto",
          description:
-            "Cuéntame qué quieres resolver, aunque todavía no sepas qué necesitas construir.",
+            "Cuéntame qué quieres resolver, aunque todavía no sepas qué necesitas construir. He trabajado con empresas grandes y con negocios locales: el tamaño cambia el alcance, no el nivel de detalle.",
       },
       title: "¿Listo para construir algo extraordinario?",
       description:
