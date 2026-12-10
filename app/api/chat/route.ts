@@ -1,9 +1,8 @@
-import { readFile } from "node:fs/promises";
-import { join } from "node:path";
 import { google } from "@ai-sdk/google";
 import { streamText } from "ai";
 import { type NextRequest, NextResponse } from "next/server";
 import { PROFESSIONAL_LINKS } from "@/config/links";
+import portfolioContent from "@/public/portfolio-content.json";
 
 type ChatMessage = { role: "user" | "assistant"; content: string };
 type ChatRequest = { messages?: ChatMessage[]; locale?: string };
@@ -54,35 +53,21 @@ function hasOffensiveContent(message: string): boolean {
 }
 
 // --- Corpus: the whole portfolio, no retrieval. 46 chunks ≈ 8k tokens/locale. ---
+// Imported (not read from disk) so it gets traced into the serverless bundle:
+// fs reads of public/ do not exist in the Vercel function.
 
-let contentCache: Chunk[] | null = null;
+const chunks = portfolioContent as Chunk[];
 const contextCache = new Map<string, string>();
 
-async function loadContext(locale: string): Promise<string> {
+function loadContext(locale: string): string {
    const cached = contextCache.get(locale);
    if (cached) return cached;
 
-   if (!contentCache) {
-      try {
-         const raw = await readFile(
-            join(process.cwd(), "public", "portfolio-content.json"),
-            "utf-8",
-         );
-         contentCache = JSON.parse(raw) as Chunk[];
-      } catch (error) {
-         console.error(
-            "[chat-api] Could not load portfolio-content.json:",
-            error,
-         );
-         contentCache = [];
-      }
-   }
-
-   const chunks = contentCache.filter((c) => !c.locale || c.locale === locale);
+   const forLocale = chunks.filter((c) => !c.locale || c.locale === locale);
    // Drop ids/locale: they carry no meaning for the model and invite it to invent markers
    // by copying chunk ids (e.g. [SKILLS-ES]).
    const text = JSON.stringify(
-      chunks.map(({ id: _id, locale: _locale, ...rest }) => rest),
+      forLocale.map(({ id: _id, locale: _locale, ...rest }) => rest),
    );
    contextCache.set(locale, text);
    return text;
@@ -288,7 +273,7 @@ export async function POST(request: NextRequest) {
          });
       }
 
-      const context = await loadContext(locale);
+      const context = loadContext(locale);
       const system = buildSystemPrompt(locale, context);
 
       return streamResponse(() => makeStream(system, messages));

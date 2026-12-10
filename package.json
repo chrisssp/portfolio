@@ -5,7 +5,7 @@
    "scripts": {
       "predev": "npx tsx scripts/generate-content-json.ts",
       "dev": "next dev",
-      "postbuild": "npx tsx scripts/generate-content-json.ts",
+      "prebuild": "npx tsx scripts/generate-content-json.ts",
       "build": "next build",
       "start": "next start",
       "lint": "eslint",
