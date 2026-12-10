@@ -1,5 +1,10 @@
 # chat-defense Specification
 
+> **Superseded 2026-12-09.** The pre-flight keyword filter was removed: unrelated questions
+> are answered with a scope redirect by the model instead of being blocked before the call.
+> What remains server-side is the rate limit, the offensive-content filter and Gemini safety
+> settings.
+
 ## Purpose
 
 Server-side defense mechanisms for the chatbot: pre-flight keyword filtering, system prompt personality rules, Gemini safety settings, playful jailbreak redirects, and offensive content termination. Defense is overt since the repo is public.

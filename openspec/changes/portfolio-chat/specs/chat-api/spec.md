@@ -1,5 +1,9 @@
 # chat-api Specification
 
+> **Superseded 2026-12-09.** The route no longer retrieves by keyword and no longer runs
+> Gemini 2.5 Flash: it streams `gemini-3.5-flash-lite` grounded on the full locale-filtered
+> `portfolio-content.json`. Retrieval/model requirements below are historical.
+
 ## Purpose
 
 Server-side API route that accepts chat messages, retrieves relevant portfolio context via keyword matching, and streams Gemini 2.5 Flash responses. Enforces safety, rate limiting, and locale-aware replies.

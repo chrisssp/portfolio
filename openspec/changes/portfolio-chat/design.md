@@ -1,5 +1,10 @@
 # Design: Cooper — AI Portfolio Chatbot
 
+> **Superseded 2026-12-09.** The route now uses `gemini-3.5-flash-lite` and injects the whole
+> locale-filtered `portfolio-content.json` as grounding: no keyword retrieval, no Groq
+> fallback, no pre-flight keyword filter. The keyword-RAG rows below are the original design;
+> `app/api/chat/route.ts` is the source of truth.
+
 ## Technical Approach
 
 Four-layer architecture: build-time content extraction → server-side API with keyword RAG → streaming Gemini 2.5 Flash → lazy-loaded client widget. The system is purely additive — no existing files are modified except `package.json` (new deps). Defense is server-side enforced since the repo is public.

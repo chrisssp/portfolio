@@ -15,6 +15,7 @@ import { readFile } from "node:fs/promises";
 import { resolve } from "node:path";
 import { glob } from "fast-glob";
 import matter from "gray-matter";
+import { TECHNOLOGIES } from "../config/technologies";
 
 // --- Types ---
 
@@ -39,6 +40,7 @@ interface ContentChunk {
    company?: string;
    role?: string;
    date?: string;
+   location?: string;
    tags?: string[];
    // Blog-specific
    postSlug?: string;
@@ -102,6 +104,7 @@ interface ExperienceItem {
    date?: string;
    tags?: string[];
    product?: string;
+   location?: string;
 }
 
 interface ExperienceLocale {
@@ -282,6 +285,7 @@ function extractChunks(modules: Record<string, unknown>): ContentChunk[] {
                role: item.role,
                date: item.date,
                tags: item.tags,
+               location: item.location,
             });
          }
       }
@@ -343,7 +347,9 @@ function extractChunks(modules: Record<string, unknown>): ContentChunk[] {
             title: langData.title,
             description: langData.description,
             fullDescription: langData.fullDescription,
-            techStack: data.techStack,
+            techStack: data.techStack?.map(
+               (slug) => TECHNOLOGIES[slug]?.name ?? slug,
+            ),
             challenge: langData.challenge,
             ecosystem: ecosystemItems.length > 0 ? ecosystemItems : undefined,
             certificates: certificates.length > 0 ? certificates : undefined,
@@ -408,6 +414,20 @@ async function main() {
       "../public/portfolio-content.json",
    );
    writeFileSync(outputPath, JSON.stringify(chunks, null, 2));
+
+   // Sanity check: a truncated/partial corpus silently breaks the chat's grounding.
+   const malformed = chunks.filter(
+      (c) => !c.id || !c.section || !c.locale || !c.title,
+   );
+   const missingLocale = (["en", "es"] as const).filter(
+      (locale) => !chunks.some((c) => c.locale === locale),
+   );
+   if (chunks.length < 40 || malformed.length > 0 || missingLocale.length > 0) {
+      console.error(
+         `[content-gen] Sanity check FAILED: chunks=${chunks.length}, malformed=${malformed.length}, missingLocales=${missingLocale.join(",")}`,
+      );
+      process.exit(1);
+   }
 
    const stats = {
       total: chunks.length,
