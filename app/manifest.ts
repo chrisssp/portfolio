@@ -9,7 +9,7 @@ export default function manifest(): MetadataRoute.Manifest {
       display: "standalone",
       orientation: "any",
       background_color: "#f5f7fa",
-      theme_color: "#026fac",
+      theme_color: "#0a6ab8",
       icons: [
          {
             src: "/assets/images/profile/isotipo-black-round.png",

@@ -14,7 +14,7 @@ interface HeroProps {
 export const Hero = ({ dict }: HeroProps) => {
    const profileImg = "/assets/images/profile/me.webp";
    const actionClassName =
-      "inline-flex items-center justify-center gap-2 rounded-xl sm:rounded-2xl border border-subtle px-3 xs:px-4 sm:px-6 py-2 sm:py-3 text-sm sm:text-base font-bold transition-all hover:scale-[1.02] active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary motion-reduce:transition-none motion-reduce:transform-none";
+      "inline-flex items-center justify-center gap-2 rounded-control border border-subtle px-4 py-2 sm:px-6 sm:py-3 text-sm sm:text-base font-bold transition-all hover:scale-[1.02] active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40 focus-visible:ring-offset-2 focus-visible:ring-offset-page motion-reduce:transition-none motion-reduce:transform-none";
    const socialClassName =
       "inline-flex items-center gap-2 py-1 text-sm text-secondary hover:text-primary hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary";
 

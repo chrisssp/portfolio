@@ -33,7 +33,7 @@ export const Card = forwardRef<HTMLDivElement, CardProps>(
       return (
          <div
             ref={ref}
-            className={`rounded-2xl ${variantStyles[variant]} ${paddingStyles[padding]} ${className}`}
+            className={`rounded-card ${variantStyles[variant]} ${paddingStyles[padding]} ${className}`}
             {...props}
          >
             {children}

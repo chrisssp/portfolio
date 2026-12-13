@@ -55,7 +55,7 @@ export const CTA = ({
          rel="noopener noreferrer"
          className={
             home
-               ? "inline-flex w-auto lg:w-full items-center justify-center gap-2 px-5 xs:px-8 py-2 sm:py-3 rounded-xl sm:rounded-2xl border border-subtle bg-page/50 text-primary font-bold text-sm sm:text-base leading-none hover:bg-page/80 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
+               ? "inline-flex w-auto lg:w-full items-center justify-center gap-2 px-4 py-2 sm:px-6 sm:py-3 rounded-control border border-subtle bg-page/50 text-primary font-bold text-sm sm:text-base leading-none hover:bg-page/80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40 focus-visible:ring-offset-2 focus-visible:ring-offset-page"
                : "w-auto lg:w-full"
          }
       >

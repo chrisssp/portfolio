@@ -8,8 +8,6 @@
       --color-slate-900: #171c28;
       --color-slate-800: #1f2633;
       --color-slate-700: #2f3a53;
-      --color-slate-200: #c5cddb;
-      --color-slate-100: #eaecf2;
       --color-white-off: #f5f7fa;
 
       --color-cyan-600: #0284c7;
@@ -20,14 +18,16 @@
 
       /* --- Semantic Mapping (Light) --- */
       --bg-page: var(--color-white-off);
-      --bg-surface: var(--color-slate-100);
+      --bg-surface: #edf1f7;
       --text-body: var(--color-slate-900);
-      --border-subtle: var(--color-slate-200);
-      --brand-primary: #026fac;
-      --brand-primary-r: 2;
-      --brand-primary-g: 111;
-      --brand-primary-b: 172;
-      --contrast-primary: var(--color-white-off);
+      --border-subtle: #d9e1ec;
+      --brand-primary: #0a6ab8;
+      --brand-primary-r: 10;
+      --brand-primary-g: 106;
+      --brand-primary-b: 184;
+      --brand-primary-hover: #085a93;
+      --brand-primary-soft: #e3eef8;
+      --contrast-primary: #ffffff;
 
       /* Color de rejilla más sutil para modo claro */
       --grid-line-color: rgba(23, 28, 40, 0.07);
@@ -51,7 +51,9 @@
       --brand-primary-r: 82;
       --brand-primary-g: 209;
       --brand-primary-b: 255;
-      --contrast-primary: var(--color-slate-900);
+      --brand-primary-hover: #7cc4ff;
+      --brand-primary-soft: #12283f;
+      --contrast-primary: #071019;
 
       /* Color de rejilla sutil para modo oscuro */
       --grid-line-color: rgba(245, 247, 250, 0.05);
@@ -73,6 +75,11 @@
    --color-primary: var(--brand-primary);
    --color-primary-contrast: var(--contrast-primary);
    --color-white-off: #f5f7fa;
+
+   /* Radii */
+   --radius-card: 16px;
+   --radius-control: 12px;
+   --radius-pill: 9999px;
 
    /* Custom Breakpoints */
    --breakpoint-xs: 375px;

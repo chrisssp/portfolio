@@ -104,8 +104,8 @@ export default function RootNotFound() {
 					gap: 0.5rem;
 					margin-top: 2.5rem;
 					padding: 0.75rem 1.5rem;
-					background: #026fac;
-					color: #f5f7fa;
+					background: #0a6ab8;
+					color: #ffffff;
 					text-decoration: none;
 					border-radius: 1rem;
 					font-weight: 700;
