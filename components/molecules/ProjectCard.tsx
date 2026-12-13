@@ -1,4 +1,7 @@
+"use client";
+
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import {
    MdArrowForward,
    MdArticle,
@@ -8,6 +11,7 @@ import {
 } from "react-icons/md";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary, ProjectItem } from "@/i18n/types";
+import { navigateWithTransition } from "@/lib/view-transition";
 import { Button } from "../atoms/Button";
 import { FeatureCard } from "./FeatureCard";
 
@@ -32,6 +36,7 @@ export const ProjectCard = ({
    previousImageLabel,
    nextImageLabel,
 }: ProjectCardProps) => {
+   const router = useRouter();
    const handleViewDetails = () => {
       if (typeof window === "undefined") return;
       const basePath = `/${lang}`;
@@ -43,7 +48,14 @@ export const ProjectCard = ({
       <>
          <Link
             href={`/${lang}/projects/${project.id}`}
-            onClick={handleViewDetails}
+            onClick={(event) => {
+               handleViewDetails();
+               navigateWithTransition(
+                  event,
+                  () => router.push(`/${lang}/projects/${project.id}`),
+                  "to-detail",
+               );
+            }}
          >
             <Button variant="primary" icon={<MdArrowForward />}>
                {actions.view_details}

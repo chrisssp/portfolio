@@ -4,7 +4,14 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useTheme } from "next-themes";
-import { type CSSProperties, useEffect, useRef, useState } from "react";
+import {
+   addTransitionType,
+   type CSSProperties,
+   startTransition,
+   useEffect,
+   useRef,
+   useState,
+} from "react";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 import {
    MdArrowBack,
@@ -21,6 +28,7 @@ import { useMobileMenu } from "@/components/contexts/MobileMenuContext";
 import { PROFESSIONAL_LINKS } from "@/config/links";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/types";
+import { navigateWithTransition } from "@/lib/view-transition";
 import { Button } from "../atoms/Button";
 import { Typography } from "../atoms/Typography";
 
@@ -120,7 +128,10 @@ export const Header = ({
    const toggleLanguage = () => {
       const newLang = lang === "en" ? "es" : "en";
       const newPath = pathname.replace(`/${lang}`, `/${newLang}`);
-      router.replace(newPath);
+      startTransition(() => {
+         addTransitionType("lang-switch");
+         router.replace(newPath);
+      });
    };
 
    const cycleTheme = () => {
@@ -129,16 +140,23 @@ export const Header = ({
       else setTheme("system");
    };
 
+   const pushBack = (href: string) => {
+      startTransition(() => {
+         addTransitionType("nav-back");
+         router.push(href);
+      });
+   };
+
    const handleBackClick = () => {
       // Intenta ir a la página anterior del historial
       if (window.history.length > 1) {
          window.history.back();
       } else if (backHref) {
          // Si no hay historial anterior, usa el fallback
-         router.push(backHref);
+         pushBack(backHref);
       } else {
          // Si no hay backHref definido, regresa a home
-         router.push(`/${lang}`);
+         pushBack(`/${lang}`);
       }
    };
 
@@ -162,6 +180,13 @@ export const Header = ({
                <div className="flex items-center gap-4 xs:gap-6">
                   <Link
                      href={`/${lang}`}
+                     onClick={(event) =>
+                        navigateWithTransition(
+                           event,
+                           () => router.push(`/${lang}`),
+                           "nav-back",
+                        )
+                     }
                      className="relative h-9 w-9 xs:h-10 xs:w-10 sm:h-12 sm:w-12 hover:scale-110 active:scale-95 transition-all duration-300 shrink-0"
                   >
                      {/* Logo para modo claro */}
@@ -211,6 +236,13 @@ export const Header = ({
                                        navLinksRef.current.set(link.id, el);
                                  }}
                                  href={link.href ?? `/${lang}#${link.id}`}
+                                 onClick={(event) => {
+                                    const href = link.href;
+                                    if (href)
+                                       navigateWithTransition(event, () =>
+                                          router.push(href),
+                                       );
+                                 }}
                                  className={`relative z-10 px-4 lg:px-6 py-2.5 transition-all duration-300 rounded-xl hover:text-primary hover:scale-[1.02] active:scale-95 flex items-center ${
                                     activeSection === link.id
                                        ? "text-primary"
@@ -336,7 +368,14 @@ export const Header = ({
                         <Link
                            key={link.id}
                            href={link.href ?? `/${lang}#${link.id}`}
-                           onClick={() => setMobileMenuOpen(false)}
+                           onClick={(event) => {
+                              setMobileMenuOpen(false);
+                              const href = link.href;
+                              if (href)
+                                 navigateWithTransition(event, () =>
+                                    router.push(href),
+                                 );
+                           }}
                            className={`flex items-center justify-between p-3 sm:p-4 rounded-xl sm:rounded-2xl border transition-all duration-200 ${
                               activeSection === link.id
                                  ? "bg-primary text-primary-contrast border-primary shadow-md"

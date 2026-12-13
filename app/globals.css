@@ -558,3 +558,112 @@ code:not(pre code) {
    font-size: 0.875rem;
    overflow-wrap: break-word;
 }
+
+/* ─── View Transitions (React 19.3) ──────────────────────────────────────── */
+/* Class names are set in app/[lang]/template.tsx enter/exit maps. */
+
+@keyframes page-in {
+   from {
+      opacity: 0;
+      transform: translateY(8px);
+   }
+   to {
+      opacity: 1;
+      transform: translateY(0);
+   }
+}
+
+@keyframes page-out {
+   from {
+      opacity: 1;
+      transform: translateY(0);
+   }
+   to {
+      opacity: 0;
+      transform: translateY(-8px);
+   }
+}
+
+@keyframes slide-from-left {
+   from {
+      opacity: 0;
+      transform: translateX(-24px);
+   }
+   to {
+      opacity: 1;
+      transform: translateX(0);
+   }
+}
+
+@keyframes slide-to-right {
+   from {
+      opacity: 1;
+      transform: translateX(0);
+   }
+   to {
+      opacity: 0;
+      transform: translateX(24px);
+   }
+}
+
+@keyframes fade-in-soft {
+   from {
+      opacity: 0;
+   }
+   to {
+      opacity: 1;
+   }
+}
+
+@keyframes fade-out-soft {
+   from {
+      opacity: 1;
+   }
+   to {
+      opacity: 0;
+   }
+}
+
+::view-transition-group(root) {
+   animation-duration: 250ms;
+}
+
+::view-transition-new(.page-in) {
+   animation: page-in 250ms ease-out both;
+}
+
+::view-transition-old(.page-out) {
+   animation: page-out 250ms ease-out both;
+}
+
+::view-transition-new(.slide-from-left) {
+   animation: slide-from-left 250ms ease-out both;
+}
+
+::view-transition-old(.slide-to-right) {
+   animation: slide-to-right 250ms ease-out both;
+}
+
+::view-transition-new(.fade-in-soft) {
+   animation: fade-in-soft 220ms ease-out both;
+}
+
+::view-transition-old(.fade-out-soft) {
+   animation: fade-out-soft 220ms ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+   ::view-transition-group(*),
+   ::view-transition-old(*),
+   ::view-transition-new(*) {
+      animation: none !important;
+   }
+}
+
+/* Con View Transitions el snapshot ya anima la entrada: se anula la animación
+   CSS de la plantilla para no duplicarla. Sin soporte, el fallback sigue vivo. */
+@supports (view-transition-name: none) {
+   .animate-page-enter {
+      animation: none;
+   }
+}

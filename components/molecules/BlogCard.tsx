@@ -1,8 +1,12 @@
+"use client";
+
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { Typography } from "@/components/atoms/Typography";
 import type { Dictionary } from "@/i18n/types";
 import { formatTag } from "@/lib/blog/format";
 import type { BlogPostListItem } from "@/lib/blog/schema";
+import { navigateWithTransition } from "@/lib/view-transition";
 
 interface BlogCardProps {
    post: BlogPostListItem;
@@ -18,6 +22,7 @@ export function BlogCard({
    labels,
    variant = "full",
 }: BlogCardProps) {
+   const router = useRouter();
    const { slug, frontmatter, readingTimeMinutes } = post;
    const isCompact = variant === "compact";
    const formattedDate = new Date(frontmatter.date).toLocaleDateString(locale, {
@@ -120,6 +125,13 @@ export function BlogCard({
          </div>
          <Link
             href={`/${locale}/blog/${slug}`}
+            onClick={(event) =>
+               navigateWithTransition(
+                  event,
+                  () => router.push(`/${locale}/blog/${slug}`),
+                  "to-detail",
+               )
+            }
             aria-label={frontmatter.title}
             className="absolute inset-0 rounded-2xl focus-visible:ring-2 focus-visible:ring-primary/50 focus-visible:outline-none"
          />
