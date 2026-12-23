@@ -12,6 +12,8 @@
     "Córdoba, Veracruz, Mexico · Open to relocation"
   }
 
+  // Jerarquía: nombre 700, títulos 600, etiquetas internas 500, texto normal 400
+
   show: resume.with(
     paper: "us-letter",
     heading-settings: (
@@ -26,8 +28,8 @@
       line-stroke: 0.04em + black,
     ),
     font-settings: (
-      font-family: "TeX Gyre Pagella",
-      font-size: 10pt,
+      font-family: "IBM Plex Sans",
+      font-size: 9.7pt,
       author-font-size: 25pt,
       lang: lang,
     ),
