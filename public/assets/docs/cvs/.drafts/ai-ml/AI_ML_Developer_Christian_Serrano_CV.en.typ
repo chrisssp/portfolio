@@ -12,14 +12,14 @@
 
   == Technical Skills
   #multi-line-list(
-    single-line-entry([*AI & ML:*], [Gemini API, LangChain, LLM Orchestration, Prompt Engineering, RAG, Behavioral Analytics, NLP], []),
-    single-line-entry([*Languages:*], [Python, TypeScript, Java, SQL], []),
-    single-line-entry([*Frameworks:*], [Django, FastAPI, Node.js (NestJS, Express), React Native, Expo], []),
-    single-line-entry([*Data & Storage:*], [PostgreSQL, Supabase, MongoDB, Firebase, Row Level Security], []),
-    single-line-entry([*ML/Data Tools:*], [Pandas, NumPy, Real-time Inference, Time Series, Predictive Modeling], []),
-    single-line-entry([*Infrastructure:*], [Docker, Docker Compose, Git, GitHub, Linux, CI/CD, GitHub Actions], []),
-    single-line-entry([*Methodologies:*], [Agile, Scrum, Kanban, XP, Design Thinking, SDD], []),
-    single-line-entry([*Familiar with:*], [TensorFlow, PyTorch, Scikit-learn, Hugging Face, AWS, Azure], [])
+    single-line-entry([#text(weight: "medium")[AI & ML:]], [Gemini API, LangChain, LLM Orchestration, Prompt Engineering, RAG, Behavioral Analytics, NLP], []),
+    single-line-entry([#text(weight: "medium")[Languages:]], [Python, TypeScript, Java, SQL], []),
+    single-line-entry([#text(weight: "medium")[Frameworks:]], [Django, FastAPI, Node.js (NestJS, Express), React Native, Expo], []),
+    single-line-entry([#text(weight: "medium")[Data & Storage:]], [PostgreSQL, Supabase, MongoDB, Firebase, Row Level Security], []),
+    single-line-entry([#text(weight: "medium")[ML/Data Tools:]], [Pandas, NumPy, Real-time Inference, Time Series, Predictive Modeling], []),
+    single-line-entry([#text(weight: "medium")[Infrastructure:]], [Docker, Docker Compose, Git, GitHub, Linux, CI/CD, GitHub Actions], []),
+    single-line-entry([#text(weight: "medium")[Methodologies:]], [Agile, Scrum, Kanban, XP, Design Thinking, SDD], []),
+    single-line-entry([#text(weight: "medium")[Familiar with:]], [TensorFlow, PyTorch, Scikit-learn, Hugging Face, AWS, Azure], [])
   )
 
   == Professional Experience
@@ -27,39 +27,39 @@
     (
       ..exp-azteca,
       list-items: (
-        [Led the development of *Azkali*, an AI copilot integrating *Gemini 2.5 Flash-Lite* for real-time behavioral spending analysis.],
-        [Built a real-time impulsivity detection engine translating monetary costs into operational opportunity costs using *Design Thinking*.],
+        [Led the development of #text(weight: "medium")[Azkali], an AI copilot integrating #text(weight: "medium")[Gemini 2.5 Flash-Lite] for real-time behavioral spending analysis.],
+        [Built a real-time impulsivity detection engine translating monetary costs into operational opportunity costs using #text(weight: "medium")[Design Thinking].],
         [Selected among 1,500 participants nationwide for the on-site phase of Talent Land 2026.],
       )
     ),
     (
       ..exp-7d,
       list-items: (
-        [Led the evolution of *7D-Compass*, automating payment reconciliation and reducing operational time by *95%*.],
-        [Implemented a centralized audit engine reconciling *\$5.5M USD* in transactions through complex validation logic.],
-        [Optimized system security using *JWT/Bcrypt* following *OWASP* standards.],
+        [Led the evolution of #text(weight: "medium")[7D-Compass], automating payment reconciliation and reducing operational time by #text(weight: "medium")[95%].],
+        [Implemented a centralized audit engine reconciling #text(weight: "medium")[\$5.5M USD] in transactions through complex validation logic.],
+        [Optimized system security using #text(weight: "medium")[JWT/Bcrypt] following #text(weight: "medium")[OWASP] standards.],
       )
     ),
     (
       ..exp-coppel,
       list-items: (
-        [Built *Coppel Nexus*, a gamified referral ecosystem for corporate expansion (React Native/Node.js).],
+        [Built #text(weight: "medium")[Coppel Nexus], a gamified referral ecosystem for corporate expansion (React Native/Node.js).],
         [Selected among 1,400+ participants nationwide for the on-site phase of Talent Land 2025.],
-        [Managed the team by strictly implementing *XP* and *Kanban* methodologies.],
+        [Managed the team by strictly implementing #text(weight: "medium")[XP] and #text(weight: "medium")[Kanban] methodologies.],
       )
     ),
     (
       ..exp-pepsico,
       list-items: (
-        [Developed *Master Template Rutas Power App*, a centralized Web App (Angular/MongoDB) replacing legacy Excel workflows.],
-        [Automated processing of *+100k records*, reducing manual errors to zero.],
+        [Developed #text(weight: "medium")[Master Template Rutas Power App], a centralized Web App (Angular/MongoDB) replacing legacy Excel workflows.],
+        [Automated processing of #text(weight: "medium")[+100k records], reducing manual errors to zero.],
         [Designed the solution optimizing processing time by 70%.],
       )
     ),
     (
       ..exp-flacks,
       list-items: (
-        [Deployed *Flack's Cut and Connect*, a complete digital ecosystem (Web and Mobile), automating 100% of appointments.],
+        [Deployed #text(weight: "medium")[Flack's Cut and Connect], a complete digital ecosystem (Web and Mobile), automating 100% of appointments.],
         [Built a REST API with Java (Spring Boot) and PostgreSQL to centralize inventory and sales.],
       )
     )
@@ -71,15 +71,15 @@
       ..proj-azkali([_Python, Gemini AI, React Native, Supabase_]),
       list-items: (
         [Behavioral AI copilot that generates cognitive friction on impulsive purchases by showing costs in work hours.],
-        [Integrated *Gemini 2.5 Flash-Lite* for real-time spending analysis and gamification mechanics.],
-        [Architected the multi-platform ecosystem using *React Native* (Expo) and *Supabase*.],
+        [Integrated #text(weight: "medium")[Gemini 2.5 Flash-Lite] for real-time spending analysis and gamification mechanics.],
+        [Architected the multi-platform ecosystem using #text(weight: "medium")[React Native] (Expo) and #text(weight: "medium")[Supabase].],
       ),
     ),
     (
       ..proj-iapex([_Python, Django, Spring Boot, PostgreSQL, AI_]),
       list-items: (
         [Hybrid AI ecosystem for locating missing patients in healthcare institutions.],
-        [Implemented a *hybrid information fusion* engine (Facial recognition + Textual search).],
+        [Implemented a #text(weight: "medium")[hybrid information fusion] engine (Facial recognition + Textual search).],
         [Designed the architecture under strict privacy protocols and medical data security standards.],
       ),
     ),
@@ -87,8 +87,8 @@
       ..proj-dabetai([_Python, React Native, NestJS, Wearables_]),
       list-items: (
         [Preventive diabetes platform connecting wearables with medical supervision.],
-        [Developed real-time *risk prediction algorithms* for nephropathy and retinopathy.],
-        [Improved physician-patient response efficiency by *40%* through automated alerts.],
+        [Developed real-time #text(weight: "medium")[risk prediction algorithms] for nephropathy and retinopathy.],
+        [Improved physician-patient response efficiency by #text(weight: "medium")[40%] through automated alerts.],
       ),
     )
   )

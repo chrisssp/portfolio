@@ -12,16 +12,16 @@
 
   == Habilidades técnicas
   #multi-line-list(
-    single-line-entry([*CI/CD y automatización:*], [GitHub Actions, Pipelines CI/CD, despliegues automatizados, automatización de procesos], []),
-    single-line-entry([*Contenedores y virtualización:*], [Docker, Docker Compose, Linux, Vercel, Netlify], []),
-    single-line-entry([*Cloud e infraestructura:*], [AWS, Azure, Supabase, Microservicios, GraphQL], []),
-    single-line-entry([*Scripting y programación:*], [Node.js, Python, Bash, TypeScript, APIs REST], []),
-    single-line-entry([*Bases de datos:*], [PostgreSQL, MongoDB, Supabase, MySQL, SQL Server], []),
-    single-line-entry([*Seguridad y cumplimiento:*], [JWT, Bcrypt, Estándares OWASP, Row Level Security, privacidad de datos], []),
-    single-line-entry([*Monitoreo y observabilidad:*], [Optimización de rendimiento (3.2x TTI), motores de auditoría, validación], []),
-    single-line-entry([*Metodologías:*], [SDD (Spec-Driven Development), Agile, Scrum, Kanban, XP, Design Thinking], []),
-    single-line-entry([*Herramientas y OS:*], [Git, GitHub, Linux, Claude Code, OpenCode, MCP, Figma, JUnit, Jest, Cypress], []),
-    single-line-entry([*Familiarizado con:*], [.NET, Kotlin, Firebase, Kafka, Java, Spring Boot, Angular, React], [])
+    single-line-entry([#text(weight: "medium")[CI/CD y automatización:]], [GitHub Actions, Pipelines CI/CD, despliegues automatizados, automatización de procesos], []),
+    single-line-entry([#text(weight: "medium")[Contenedores y virtualización:]], [Docker, Docker Compose, Linux, Vercel, Netlify], []),
+    single-line-entry([#text(weight: "medium")[Cloud e infraestructura:]], [AWS, Azure, Supabase, Microservicios, GraphQL], []),
+    single-line-entry([#text(weight: "medium")[Scripting y programación:]], [Node.js, Python, Bash, TypeScript, APIs REST], []),
+    single-line-entry([#text(weight: "medium")[Bases de datos:]], [PostgreSQL, MongoDB, Supabase, MySQL, SQL Server], []),
+    single-line-entry([#text(weight: "medium")[Seguridad y cumplimiento:]], [JWT, Bcrypt, Estándares OWASP, Row Level Security, privacidad de datos], []),
+    single-line-entry([#text(weight: "medium")[Monitoreo y observabilidad:]], [Optimización de rendimiento (3.2x TTI), motores de auditoría, validación], []),
+    single-line-entry([#text(weight: "medium")[Metodologías:]], [SDD (Spec-Driven Development), Agile, Scrum, Kanban, XP, Design Thinking], []),
+    single-line-entry([#text(weight: "medium")[Herramientas y OS:]], [Git, GitHub, Linux, Claude Code, OpenCode, MCP, Figma, JUnit, Jest, Cypress], []),
+    single-line-entry([#text(weight: "medium")[Familiarizado con:]], [.NET, Kotlin, Firebase, Kafka, Java, Spring Boot, Angular, React], [])
   )
 
   == Experiencia profesional
@@ -29,37 +29,37 @@
     (
       ..exp-7d,
       list-items: (
-        [Lideré la evolución de *7D-Compass*, automatizando la conciliación de pagos mediante flujos CI/CD y reduciendo el tiempo operativo en un *95%*.],
-        [Implementé un motor de auditoría centralizado para conciliar *\$5.5M USD* en transacciones mediante lógica de validación automatizada y monitoreo de infraestructura.],
-        [Contenericé el stack de la aplicación usando *Docker* y *Docker Compose*, optimizando despliegues entre entornos.],
-        [Optimicé la seguridad del sistema con *JWT/Bcrypt* siguiendo estándares *OWASP* y mejoré el rendimiento de entrega del frontend en *3.2x*.],
+        [Lideré la evolución de #text(weight: "medium")[7D-Compass], automatizando la conciliación de pagos mediante flujos CI/CD y reduciendo el tiempo operativo en un #text(weight: "medium")[95%].],
+        [Implementé un motor de auditoría centralizado para conciliar #text(weight: "medium")[\$5.5M USD] en transacciones mediante lógica de validación automatizada y monitoreo de infraestructura.],
+        [Contenericé el stack de la aplicación usando #text(weight: "medium")[Docker] y #text(weight: "medium")[Docker Compose], optimizando despliegues entre entornos.],
+        [Optimicé la seguridad del sistema con #text(weight: "medium")[JWT/Bcrypt] siguiendo estándares #text(weight: "medium")[OWASP] y mejoré el rendimiento de entrega del frontend en #text(weight: "medium")[3.2x].],
       )
     ),
     (
       ..exp-pepsico,
       list-items: (
-        [Automaticé el procesamiento de *+100k registros* reemplazando flujos legacy en Excel con una aplicación web centralizada, eliminando errores manuales.],
+        [Automaticé el procesamiento de #text(weight: "medium")[+100k registros] reemplazando flujos legacy en Excel con una aplicación web centralizada, eliminando errores manuales.],
         [Optimicé el tiempo de procesamiento del backend en un 70% mediante pipelines de datos eficientes y configuración de infraestructura.],
       )
     ),
     (
       ..exp-flacks,
       list-items: (
-        [Diseñé y desplegué un ecosistema digital completo (Web + Móvil) respaldado por una *API REST* con Java Spring Boot y PostgreSQL.],
+        [Diseñé y desplegué un ecosistema digital completo (Web + Móvil) respaldado por una #text(weight: "medium")[API REST] con Java Spring Boot y PostgreSQL.],
         [Arquitecturé la infraestructura para inventario centralizado, ventas y gestión de citas sirviendo a múltiples plataformas cliente.],
       )
     ),
     (
       ..exp-coppel,
       list-items: (
-        [Construí la infraestructura para *Coppel Nexus*, un ecosistema de referidos gamificado (React Native/Node.js) durante un sprint de 72 horas.],
+        [Construí la infraestructura para #text(weight: "medium")[Coppel Nexus], un ecosistema de referidos gamificado (React Native/Node.js) durante un sprint de 72 horas.],
         [Gestioné pipelines CI/CD y flujos de despliegue como líder de equipo, coordinando lanzamientos multiplataforma.],
       )
     ),
     (
       ..exp-azteca,
       list-items: (
-        [Lideré el desarrollo de la infraestructura de *Azkali*, integrando *Supabase* para almacenamiento en tiempo real con *Row Level Security*.],
+        [Lideré el desarrollo de la infraestructura de #text(weight: "medium")[Azkali], integrando #text(weight: "medium")[Supabase] para almacenamiento en tiempo real con #text(weight: "medium")[Row Level Security].],
         [Orquesté lógica de IA Gemini con infraestructura de base de datos cloud durante un sprint de 48 horas.],
       )
     )

@@ -12,11 +12,11 @@
 
   == Habilidades técnicas
   #multi-line-list(
-    single-line-entry([*Backend:*], [Java (Spring Boot), Node.js (NestJS, Express), APIs REST, Supabase], []),
-    single-line-entry([*Frontend y móvil:*], [TypeScript, Angular, React, React Native], []),
-    single-line-entry([*Datos e infraestructura:*], [PostgreSQL, MongoDB, Docker, Docker Compose, CI/CD, GitHub Actions], []),
-    single-line-entry([*Herramientas y OS:*], [Git, GitHub, Linux, Claude Code, OpenCode, MCP], []),
-    single-line-entry([*Familiarizado con:*], [.NET, Python (FastAPI, Django), SQL Server, MySQL], [])
+    single-line-entry([#text(weight: "medium")[Backend:]], [Java (Spring Boot), Node.js (NestJS, Express), APIs REST, Supabase], []),
+    single-line-entry([#text(weight: "medium")[Frontend y móvil:]], [TypeScript, Angular, React, React Native], []),
+    single-line-entry([#text(weight: "medium")[Datos e infraestructura:]], [PostgreSQL, MongoDB, Docker, Docker Compose, CI/CD, GitHub Actions], []),
+    single-line-entry([#text(weight: "medium")[Herramientas y OS:]], [Git, GitHub, Linux, Claude Code, OpenCode, MCP], []),
+    single-line-entry([#text(weight: "medium")[Familiarizado con:]], [.NET, Python (FastAPI, Django), SQL Server, MySQL], [])
   )
 
   == Experiencia profesional
@@ -24,16 +24,16 @@
     (
       ..exp-7d,
       list-items: (
-        [Lideré la evolución de *7D-Compass* (Angular/Node.js/PostgreSQL) automatizando la conciliación de pagos y reduciendo el tiempo operativo en un *95%*.],
-        [Implementé un motor de auditoría centralizado para conciliar *\$5.5M USD* en transacciones, detectando discrepancias financieras críticas mediante lógica de validación.],
-        [Fortalecí la seguridad con *JWT/Bcrypt* siguiendo estándares *OWASP* y optimicé el rendimiento del frontend (*3.2x* TTI).],
+        [Lideré la evolución de #text(weight: "medium")[7D-Compass] (Angular/Node.js/PostgreSQL) automatizando la conciliación de pagos y reduciendo el tiempo operativo en un #text(weight: "medium")[95%].],
+        [Implementé un motor de auditoría centralizado para conciliar #text(weight: "medium")[\$5.5M USD] en transacciones, detectando discrepancias financieras críticas mediante lógica de validación.],
+        [Fortalecí la seguridad con #text(weight: "medium")[JWT/Bcrypt] siguiendo estándares #text(weight: "medium")[OWASP] y optimicé el rendimiento del frontend (#text(weight: "medium")[3.2x] TTI).],
       )
     ),
     (
       ..exp-pepsico,
       list-items: (
-        [Desarrollé *Master Template Rutas Power App* (Angular/MongoDB), que reemplazó flujos en Excel y redujo el tiempo de procesamiento en un *70%*.],
-        [Automaticé el procesamiento de más de *100k registros*.],
+        [Desarrollé #text(weight: "medium")[Master Template Rutas Power App] (Angular/MongoDB), que reemplazó flujos en Excel y redujo el tiempo de procesamiento en un #text(weight: "medium")[70%].],
+        [Automaticé el procesamiento de más de #text(weight: "medium")[100k registros].],
       )
     )
   )

@@ -12,14 +12,14 @@
 
   == Habilidades técnicas
   #multi-line-list(
-    single-line-entry([*Backend:*], [Python, Django, FastAPI, APIs REST, Celery, Microservicios], []),
-    single-line-entry([*IA y Datos:*], [Gemini API, LangChain, Pandas, NumPy], []),
-    single-line-entry([*Bases de datos:*], [PostgreSQL, MongoDB, Supabase], []),
-    single-line-entry([*Infraestructura:*], [Docker, Docker Compose, Git, GitHub, Linux, CI/CD, GitHub Actions, pytest], []),
-    single-line-entry([*Otros lenguajes:*], [Node.js, Java, TypeScript], []),
-    single-line-entry([*Frontend:*], [React, Angular, TypeScript], []),
-    single-line-entry([*Metodologías:*], [Agile, Scrum, Kanban, XP, Design Thinking, SDD], []),
-    single-line-entry([*Familiarizado con:*], [.NET, Kotlin, MySQL, Firebase, SQL Server, AWS, Azure, GraphQL, Vercel, Netlify], [])
+    single-line-entry([#text(weight: "medium")[Backend:]], [Python, Django, FastAPI, APIs REST, Celery, Microservicios], []),
+    single-line-entry([#text(weight: "medium")[IA y Datos:]], [Gemini API, LangChain, Pandas, NumPy], []),
+    single-line-entry([#text(weight: "medium")[Bases de datos:]], [PostgreSQL, MongoDB, Supabase], []),
+    single-line-entry([#text(weight: "medium")[Infraestructura:]], [Docker, Docker Compose, Git, GitHub, Linux, CI/CD, GitHub Actions, pytest], []),
+    single-line-entry([#text(weight: "medium")[Otros lenguajes:]], [Node.js, Java, TypeScript], []),
+    single-line-entry([#text(weight: "medium")[Frontend:]], [React, Angular, TypeScript], []),
+    single-line-entry([#text(weight: "medium")[Metodologías:]], [Agile, Scrum, Kanban, XP, Design Thinking, SDD], []),
+    single-line-entry([#text(weight: "medium")[Familiarizado con:]], [.NET, Kotlin, MySQL, Firebase, SQL Server, AWS, Azure, GraphQL, Vercel, Netlify], [])
   )
 
   == Experiencia profesional
@@ -27,36 +27,36 @@
     (
       ..exp-7d,
       list-items: (
-        [Lideré la evolución de *7D-Compass* (Angular/Node.js/PostgreSQL), automatizando conciliación de pagos y reduciendo tiempo operativo en *95%*.],
-        [Implementé un motor de auditoría centralizado conciliando *\$5.5M USD* en transacciones.],
-        [Optimicé seguridad usando *JWT/Bcrypt* siguiendo estándares *OWASP*.],
+        [Lideré la evolución de #text(weight: "medium")[7D-Compass] (Angular/Node.js/PostgreSQL), automatizando conciliación de pagos y reduciendo tiempo operativo en #text(weight: "medium")[95%].],
+        [Implementé un motor de auditoría centralizado conciliando #text(weight: "medium")[\$5.5M USD] en transacciones.],
+        [Optimicé seguridad usando #text(weight: "medium")[JWT/Bcrypt] siguiendo estándares #text(weight: "medium")[OWASP].],
       )
     ),
     (
       ..exp-pepsico,
       list-items: (
-        [Desarrollé *Master Template Rutas Power App* (Angular/MongoDB), automatizando *+100k registros* y reduciendo errores manuales a cero.],
+        [Desarrollé #text(weight: "medium")[Master Template Rutas Power App] (Angular/MongoDB), automatizando #text(weight: "medium")[+100k registros] y reduciendo errores manuales a cero.],
         [Diseñé pipelines de datos backend optimizando el tiempo de procesamiento en 70%.],
       )
     ),
     (
       ..exp-coppel,
       list-items: (
-        [Construí *Coppel Nexus*, un ecosistema full-stack de referidos (React Native/Node.js), liderando con XP y Kanban.],
+        [Construí #text(weight: "medium")[Coppel Nexus], un ecosistema full-stack de referidos (React Native/Node.js), liderando con XP y Kanban.],
         [Seleccionados entre más de 1,400 participantes a nivel nacional para la fase presencial de Talent Land 2025.],
       )
     ),
     (
       ..exp-azteca,
       list-items: (
-        [Lideré el desarrollo de *Azkali*, un copiloto de IA integrando Gemini 2.5 Flash-Lite en un sprint de 48 horas.],
+        [Lideré el desarrollo de #text(weight: "medium")[Azkali], un copiloto de IA integrando Gemini 2.5 Flash-Lite en un sprint de 48 horas.],
         [Seleccionados entre 1,500 participantes de todo el país para la fase presencial de Talent Land 2026.],
       )
     ),
     (
       ..exp-flacks,
       list-items: (
-        [Desplegué *Flack's Cut and Connect*, un ecosistema digital completo automatizando el 100% de las citas.],
+        [Desplegué #text(weight: "medium")[Flack's Cut and Connect], un ecosistema digital completo automatizando el 100% de las citas.],
         [Construí una API REST con Java (Spring Boot) y PostgreSQL para gestión de inventario y ventas.],
       )
     )
